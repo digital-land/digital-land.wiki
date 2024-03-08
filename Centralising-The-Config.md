@@ -7,7 +7,7 @@ manager app so that anyone can add an endpoint.
 
 See the table below on what has been centralised.
 
-|Collection|Status|Link|
+| Collection | Status | Link |
 | legislation | complete | [here](https://github.com/digital-land/legislation-collection) |
 | title boundary | requested | [here](https://github.com/digital-land/title-boundary-collection) |
 | national park | requested | [here](https://github.com/digital-land/national-park-collection) |
