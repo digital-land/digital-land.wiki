@@ -20,6 +20,7 @@
 
 ## Data Operations Manual
 
+- [[Centralising The Config]]
 - [[Key Processes]]
     - [[Validating an Endpoint]]
     - [[Adding An Endpoint]]
