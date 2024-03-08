@@ -1,20 +1,17 @@
-There are a set of key processes that we need to do to the platform to ensure it is getting data onto it and it is getting the correct data. 
-Specifically there are two processes that are essential, validating an endpoint and adding an endpoint. but there are several others that
-data management require us to do. the dream is to migrate these processes to an application but that will take time. While we build this
-we need to continue to operate the platform.
+There are a set of key processes that enable us to operate the platform. Hopefully we'll migrate these to an application when we get the chance!
 
 The set of processes are as follows:
 
-• [Validating An Endpoint](/key-processes/validate-endpoint.html)
+• [[Validating An Endpoint]]
 
-• [Adding An Endpoint](/key-processes/add-endpoint.html)
+• [[Adding An Endpoint]]
 
-• [Creating A New Collection](/key-processes/add-collection.html)
+• [[Creating A New Collection]]
 
-• [Adding A New Dataset](/key-processes/add-dataset.html)
+• [[Adding A New Dataset]]
 
-• [Ending An Endpoint](/key-processes/end-endpoint.html)
+• [[Ending An Endpoint]]
 
-• [Retiring A Resource](/key-processes/retire-resource.html)
+• [[Retiring A Resource]]
 
-• [Assigning Entity Number To Entries](/key-processes/assign-entities.html)
+• [[Assigning Entities]]
