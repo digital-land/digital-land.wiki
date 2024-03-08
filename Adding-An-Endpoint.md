@@ -1,12 +1,12 @@
----
 :warning: before adding an endpoint it's worth validating the endpoint see our process [here](/key-processes/validate-endpoint.html)
----
 
----
+
+
 :warning: We are currently attempting to centralise both pipeline and collection configuration files. There are
 two sets of instructions below depending on whether we have centralised the files for the collection you are 
 altering. See for a list of collections that we are working on.
----
+
+
 
 ### Adding Endpoints To A Non-centralised Collection
 
