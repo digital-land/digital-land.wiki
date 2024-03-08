@@ -8,7 +8,7 @@ The set of processes are as follows:
 
 • [[Creating A Collection]]
 
-• [[Adding A New Dataset]]
+• [[Adding A Dataset]]
 
 • [[Ending An Endpoint]]
 
