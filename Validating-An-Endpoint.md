@@ -1,6 +1,7 @@
----
 :warning: We are currently attempting to centralise both pipeline and collection configuration files. this does not
 affect the current validation process. See for a list of collections that we are working on.
+
+
 
 
 The main way to validate endpoints is by using the endpoint checker. This is a jupyter notebook in the [jupyter analysis repo](https://github.com/digital-land/jupyter-analysis).
