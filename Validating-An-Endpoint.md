@@ -1,4 +1,4 @@
---
+---
 :warning: We are currently attempting to centralise both pipeline and collection configuration files. this does not
 affect the current validation process. See for a list of collections that we are working on.
 ---
@@ -6,7 +6,7 @@ affect the current validation process. See for a list of collections that we are
 The main way to validate endpoints is by using the endpoint checker. This is a jupyter notebook in the [jupyter analysis repo](https://github.com/digital-land/jupyter-analysis).
 There is also the [publish tool](https://publish.staging.planning.data.gov.uk) (staging version to let LPAs use the production one).
 
-# Endpoint Checker
+## Endpoint Checker
 
 Most steps are explained in the notebook itself but it will require downloading the repo, and creating the right python venv including installing packages
 
