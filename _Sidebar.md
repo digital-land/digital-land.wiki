@@ -18,7 +18,7 @@
 
 ## Infrastructure
 
-## Data Operations Manual
+## [[Data Operations Manual]]
 
 - [[Centralising The Config]]
 - [[Key Processes]]
