@@ -1,3 +1,5 @@
-Welcome to the digital-land wiki!
+# Planning Data Service
 
-This is a single wiki for use across all of our repos. It primarily holds the technical documentation for our service.
+The planning data service consists of several applications and adjoining pipelines and data storage systems. The main goal is to collect data from external organisations published in accordance with data specifications published by digital land and make it available as part of a national dataset.
+
+This wiki aims to collate the technical knowledge associated with the service in one place.
