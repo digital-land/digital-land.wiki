@@ -1,6 +1,6 @@
 # Table of Contents
 
-- [[Home]]
+- [hello]([[Home]])
 - [[Getting Started]]
 
 ## Architecture
