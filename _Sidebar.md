@@ -1,23 +1,39 @@
 # Table of Contents
 
 - [[Home]]
-- [[Getting Started]]
 
 ## Architecture
 
-- [[Authentication Flow]]
-- [[Administration]]
-...
+- [[Architecture Decision Records (ADRs)]]
+- [[Solution design index]]
+    - [[Solution design]]
+        - [[Solution design - Data Pipelines]]
+        - [[Solution design - Planning Data Platform]]
+        - [[Solution design - Publish Service]]
+    - [[Solution design archive]]
+    - [[Open Design Proposals]]
+        - [[Open Design Proposal - 00X - Title (Template)]]
+        - [[Open Design Proposal 001 - Publish service - Async]]
+        - [[Open Design Proposal 002 - Data Pipelines Migration]]
 
 ## Infrastructure
 
-- [[Cron Jobs]]
-- [[Deployment Procedure]]
-- [[Environment Variables]]
-...
+## Data Operations Manual
 
-## Operations
+- [[Key Processes]]
+    - [[Validating an Endpoint]]
+    - [[Adding An Endpoint]]
+    - [[Creating A Collection]]
+    - [[Adding A Dataset]]
+    - [[Ending An Endpoint]]
+    - [[Retiring A Resource]]
+    - [[Assigning Entities]]
+    - [[Merging Entities]]
+- [[Key Concepts]]
+- [[Reference]]
 
-- [[Debugging]]
-- [[Testing]]
-...
+## Run Book
+
+## Working with LPA GIS Systems
+
+## How-to Guides
