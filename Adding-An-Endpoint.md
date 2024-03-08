@@ -28,9 +28,10 @@ make init
 
 #### 3. get your csv of endpoints to add
 
----
+
 :warning: You can get a copy of this csv generated for you by validating the endpoint
----
+
+
 
 Find or generate a csv file of the entries that need to be added
 to the collection. Make a note of the location. The following columns need to be included in the csv:
