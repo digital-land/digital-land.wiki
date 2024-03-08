@@ -6,7 +6,7 @@ The set of processes are as follows:
 
 • [[Adding An Endpoint]]
 
-• [[Creating A New Collection]]
+• [[Creating A Collection]]
 
 • [[Adding A New Dataset]]
 
