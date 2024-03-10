@@ -22,20 +22,22 @@ This odp outlines how a new python module focussed on data validations called ex
 ### Section 1: Current Data Quality Issues Raised
 ![our current pipeline setup showing that multiple phases have access to the issue log but not all of them and most of them are row based access to the data](https://github.com/digital-land/digital-land/blob/main/images/current-pipeline.drawio.png)
 
-The above picture shows how through the current pipeline step of our data workflow we regularly record issues to an issues log. At the time of writing this is primarily focussed on only recording issues when either:
+The above [picture](https://github.com/digital-land/digital-land/blob/main/images/current-pipeline.drawio.png) shows how throughout the current pipeline step of our data workflow we regularly record issues to an issues log. At the time of writing this is primarily focussed on only recording issues when either:
 
 - a value is transformed/changed when we beleive we can fix/improve the quality of the data. E.g. We convert the CRS
 - a data point/value is removed because we beleive the data is incorrect e.g. a geometry is outside of an appropriate bounding box
 
-However there are requests from the pyublish and the data management teams to record further problems:
-- a warning regarding the dat.  but no change needs to be made. For example a field is missing from the data.
-- an Error we the current data processing step needs to be stopped. for example a dataset package contains no entities so should not be pushed to s3
+There are a few limitations associated with this and it may not be capable of handling the requirements of the publish and management teams. For example:
+- It probably isn't an appropriate place to record problems in the data that aren't fixed or removed. For example missing fields. It could raise this as a warning but it would imply that it is making a transformation.
+- If a validation/check needs access to multiple rows (like duplication checks) then right now the pipeline only accesses data row by. row
+- what if there is a critical error with the data and no further processing should be done.
+- what if you wanted to raise more speculative problems rather than taking an action?
 
-I believe that these new types of validations should have a more formal framework to register what checks should be completed against which data at what stage. For example there should be a checkpoint in the above diagram at the converted resource stage (see the above diagram). this would allow us to communicate problems with a resource back to providers if there are elements missing from their data.
+I believe that certain types of validations should have a more formal framework to register what checks should be completed against which data at what stage. For example there should be a checkpoint in the above diagram at the converted resource stage (see the above diagram). this would allow us to communicate problems with a resource back to providers if there are elements missing from their data.
 
-Processing issues should still be recorded but only when changes are being made. Together with both processing issues and expectation issues we can easily communicate problems back to publishers. 
+Processing issues should still be recorded but only when changes are being made. Together with both processing issues and these new validation issues we can easily communicate problems back to publishers. 
 
-The expectation framework can be extended to other places to support any checks the data management team require, even when we don't want to communicate them back to publishers. For example the above diagram shows the dataset step in our data workflow where we create the dataset packages here would be a great place to add another checkpoint where expectations created by the data management team can be ran to either report on possible problems or stop the dataset from being loaded into the platform
+We have decided to name these new validations expectations. This new framework should be expandable to not just the example in the pipeline stage above but also to the sqlite dataset files we create in the dataset phase
 
 ### Section 2: Expectations Module
 
