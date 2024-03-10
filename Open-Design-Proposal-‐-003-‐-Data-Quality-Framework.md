@@ -20,6 +20,7 @@ This odp outlines how a new python module focussed on data validations called ex
 ## Detail
 
 ### Section 1: Current Data Quality Issues Raised
+![our current pipeline setup showing that multiple phases have access to the issue log but not all of them and most of them are row based access to the data](https://github.com/digital-land/digital-land/blob/main/images/current-pipeline.drawio.png)
 
 The above picture shows how through the current pipeline step of our data workflow we regularly record issues to an issues log. At the time of writing this is primarily focussed on only recording issues when either:
 
