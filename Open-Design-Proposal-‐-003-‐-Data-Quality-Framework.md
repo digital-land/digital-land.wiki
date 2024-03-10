@@ -39,7 +39,8 @@ This is wherre we need to identify or produce a framework for these additional d
 
 After looking around we need something very specific. The great expectations python package seemed like if would be useful but after looking at the required set-up and how difficult it is to make custom tests it seemed impractical. Hence work has been done to create our own version with similar ideals but much more customizable. We should regularly review this though as it may reduce the maintainance burden to change in the future.
 
-The main breakdown of the module is that we create checkpoints which take in a set of expected inputs (including )
+The main breakdown of the module is that we create checkpoints which take in a set of expected inputs (including data probably through a file path) and run. a set of expectations against that data. The responses to these will be record as expection responses and if problems are found then they. will be raised as expectation issues. 
+
 
 ### Changes to be made and order
 
