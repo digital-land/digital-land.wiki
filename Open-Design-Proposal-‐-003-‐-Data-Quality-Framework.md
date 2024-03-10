@@ -3,7 +3,10 @@ Author(s) - Owen Eveleigh
 ## Introduction
 We currently only record data quality issues during the pipeline section of our data workflow. While this is powerful as it can fully explain the transformations being applied to a data point it doesn't provide any framework for more checkpoint style rules which need to be applied to a particular piece of data.
 
-This odp outlines how a new python module focussed on data validations called expectations should be used to apply these checkpoint style.
+This odp outlines how a new python module focussed on data validations called expectations should be used to apply these checkpoint style checks and we should add two specific checkpoints:
+
+- converted resource - to enable us to run checks on an individual resource to communicate possible errors/warnings back to providers
+- Dataset - enables use to run more. internal expectations to see if anything is wrong at the end of dataset creation. 
 
 ## Status
 
