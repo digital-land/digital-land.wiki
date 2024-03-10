@@ -41,8 +41,35 @@ After looking around we need something very specific. The great expectations pyt
 
 The main breakdown of the module is that we create checkpoints which take in a set of expected inputs (including data probably through a file path) and run. a set of expectations against that data. The responses to these will be record as expection responses and if problems are found then they. will be raised as expectation issues. 
 
+#### Output Data Models
+
+The above data models show the two output tables from from running expectations. These are initial and we expect them to change but see below for the current reasoning for each field:
+
+Expectation Responses:
+
+* response_id - this should be based on the checkpoint being ran, the data it's being run on and the name of the expectation. Using these three things hopefully over time it could be tracked. It must be unique as it is the key field
+* 
+
+#### Issue scopes
+
+We will create different scopes for issues so that depending on the scope of the issue different information will be provided this will massively help when figuring out how to display issues to whoever is interested. Above you can see roughly the set of dataclasses and fields which will need to be made. Over time we'd expect hem to change
+
 
 ### Changes to be made and order
+
+The above is difficult to apply at once and will be of different levels of interest to different parties. I suggest the below:
+
+- Code up and test expectations work
+- Apply dataset checkpoint
+- Apply converted resource checkpoint
+
+#### Apply converted resource checkpoint
+
+IT it's important that we set up some tests on the csv that is a converted version of the providers data. This will allow us to run checks and raise probllems that can be directly connected to the data provided by them. These checks would be ran in both the pipeline and the publish tool.
+
+As you can see from the above I think it will be worth altering the pipeline for this checkpoint. Right now the mapping phase takes place after the file is converted and read in row-by-row. First of all this checkpoint needs to take place before the streaming begins so that if checks fail with an error than the pipeline is stopped also so that the checkpoint has access to the entire file. To write consistent checks that take into account the changed column names from the mapping phase it would be best to be able to do it before the checks are ran.
+
+Also the mapping phase it repeated for every row right now, given that it will be the same for every row it makes sense to do it in one step. We can then use the column_field mapping to translate between columns and fields whenever we need to refer to their original data.
 
 ### Section
 Detail of design section. You __might__ want to think about including:
