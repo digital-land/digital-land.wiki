@@ -3,7 +3,9 @@ Author(s) - Owen Eveleigh
 
 ![images showing a high level version of our data workflow with two areas highlighted where checkpoints could go](https://github.com/digital-land/digital-land/blob/main/images/high_level_architecture_v2_with_checkpoints.drawio.png)
 
-We currently only record data quality issues during the pipeline section of our data workflow. While this is powerful as it can fully explain the transformations being applied to a data point it doesn't provide any framework for more checkpoint style rules which need to be applied to a particular piece of data.
+We currently only record data quality issues during the pipeline section of our data workflow. This can be seen by the arrows connected the steps int he pipeline to the issue log box in the diagram above. While this is powerful as it can fully explain the transformations being applied to a data point it doesn't provide any framework for more checkpoint style validation checks which need to be applied to a particular piece of data. I have highlighted two key area above where additional validation checks have been requested:
+- On incoming resources from provider systems further left in the data workflow
+- On the dataset sqlite files before it's made available to the public/platform
 
 This odp outlines how a new python module focussed on data validations called expectations should be used to apply these checkpoint style checks and we should add two specific checkpoints:
 
