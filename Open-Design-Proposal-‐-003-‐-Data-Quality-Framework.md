@@ -3,14 +3,14 @@ Author(s) - Owen Eveleigh
 
 ![images showing a high level version of our data workflow with two areas highlighted where checkpoints could go](https://github.com/digital-land/digital-land/blob/main/images/high_level_architecture_v2_with_checkpoints.drawio.png)
 
-We currently only record data quality issues during the pipeline section of our data workflow. This can be seen by the arrows connected the steps int he pipeline to the issue log box in the diagram above. While this is powerful as it can fully explain the transformations being applied to a data point it doesn't provide any framework for more checkpoint style validation checks which need to be applied to a particular piece of data. I have highlighted two key area above where additional validation checks have been requested:
+We currently only record data quality issues during the pipeline section of our data workflow. this is present in the above diagram in the issue log box. While this is powerful as it can fully explain the transformations being applied to a data point it doesn't provide any framework for more checkpoint style validations. I have highlighted two key area above where additional validations have been requested:
 - On incoming resources from provider systems further left in the data workflow
 - On the dataset sqlite files before it's made available to the public/platform
 
-This odp outlines how a new python module focussed on data validations called expectations should be used to apply these checkpoint style checks and we should add two specific checkpoints:
+This ODP outlines how a new python module focussed on data validations called expectations can apply expectations on two specific checkpoints:
 
-- converted resource - to enable us to run checks on an individual resource to communicate possible errors/warnings back to providers
-- Dataset - enables use to run more. internal expectations to see if anything is wrong at the end of dataset creation. 
+- converted resource - to enable us to run expectations on an individual resource to communicate possible errors/warnings back to providers. (we do minimal processing first to establish a common tabular representation)
+- Dataset - enables use to run internal expectations to see if anything is wrong at the end of dataset creation and add a layer of protection against adding incorrect data into the public domain.
 
 ## Status
 
