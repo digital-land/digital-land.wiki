@@ -73,6 +73,7 @@ required to meet concurrency targets.
 One possible method for the load testing could be using AWS's Distributed Load Testing pattern
 (see https://aws.amazon.com/solutions/implementations/distributed-load-testing-on-aws/).
 
+
 ## Implementation considerations
 
  * New AWS resources will need to be provisioned for:
@@ -96,6 +97,28 @@ One possible method for the load testing could be using AWS's Distributed Load T
  * For load testing, it will be necessary to identify realistic figures for concurrent users and file sizes.
    * It would be useful to identify min, max and average file sizes
 
+### Prototype
+
+A prototype of the design was put together in the following repositories and tagged: 
+
+ * Frontend: https://github.com/digital-land/lpa-data-validator-frontend/tree/odp-001-prototype
+ * Backend: https://github.com/digital-land/async-request-backend/tree/odp-001-prototytpe
+
+
+### Database design
+
+In order to make the backend re-usable for other asynchronous workloads on the platform, a generic data model has
+been designed for the Request Database which should satisfy the needs for most types of request.
+
+![Request Database](/digital-land/digital-land/wiki/odp/001/images/erd.png)
+
+The design allows for arbitrary request parameters in JSON format and arbitrary response data, again in JSON format, at 
+two levels of granularity.  High-level data associated with a response can be stored in the response entity while
+lower-level or repeating data associated with a response can be stored in the related response_detail entity.
+
+It is envisaged that for some request types, response data at the root level will prove 
+sufficient, while other request types such as datafile checks will require row-level granularity and as such can make
+use of multiple response_detail entities for each row.
 
 ## Design Comments/Questions
 
