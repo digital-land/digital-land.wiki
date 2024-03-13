@@ -47,7 +47,7 @@ space does not need to cater for storage of multiple concurrent uploaded files.
 
 #### Structure
 
-![Planning Data Service System Context](/architecture/design/proposals/001-publish-async/images/containers.drawio.png)
+![Planning Data Service System Context](/digital-land/digital-land/wiki/odp/001/images/containers.drawio.png)
 
 
 The Publish Request API will manage request data and persist such to a Postgres database.
@@ -62,7 +62,7 @@ GOV.UK Notify will be used to send an email notification to users
 
 #### Interaction
 
-![Planning Data Service System Context](/architecture/design/proposals/001-publish-async/images/container-interaction.drawio.png)
+![Planning Data Service System Context](/digital-land/digital-land/wiki/odp/001/images/container-interaction.drawio.png)
 
 ### Testing
 
