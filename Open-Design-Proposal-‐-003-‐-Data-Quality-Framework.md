@@ -69,15 +69,22 @@ We will create different scopes for issues so that depending on the scope of the
 
 The above is difficult to apply at once and will be of different levels of interest to different parties. I suggest the below:
 
-- Code up and test expectations work
-- Apply dataset checkpoint
-- Apply converted resource checkpoint
+1. Code up and test expectations work and apply dataset checkpoint
+3. Apply converted resource checkpoint
 
-#### Apply converted resource checkpoint
+#### 1: Code up and test expectations work
+
+The changes required of the expectations module:
+- implement issue data classes as in the above diagram for each issue scope
+- remove suite and just build checkpoints. they could in theory load from yamls but isn't needed at the minute so just use python lists
+
+Use the dataset checkpoint as a starting point. build a base checkpoint with core functionality then delegate loading of expectations to the checkpoint class.
+
+#### 3: Apply converted resource checkpoint
 
 ![diagram with altered flow for additional checkpoint](https://github.com/digital-land/digital-land/blob/main/images/add-converted-resource-check-point.drawio.png)
 
-Finally we should incorporate tests on the csv that is a converted version of the providers data. This will allow us to run checks and raise problems that can be directly connected to the data provided by them. These checks would be ran in both the pipeline and the publish tool.
+we will need to run expectations on the csv that is a converted version of the providers data. This will allow us to run checks and raise problems that can be directly connected to the data provided by them. These checks would be ran in both the pipeline and the publish tool.
 
 As you can see from the above I think it will be worth altering the pipeline for this checkpoint. Right now the mapping phase takes place after the file is converted and read in row-by-row. First of all this checkpoint needs to take place before the streaming begins so that if checks fail with an error than the pipeline is stopped also so that the checkpoint has access to the entire file. To write consistent checks that take into account the changed column names from the mapping phase it would be best to be able to do it before the checks are ran.
 
