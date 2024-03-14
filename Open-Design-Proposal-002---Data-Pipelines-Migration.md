@@ -19,17 +19,18 @@ Coming soon.
 
 #### Structure
 
-![Data Pipelines System Context](/architecture/design/proposals/002-data-pipelines-migration/images/containers.drawio.png)
+![Data Pipelines System Context](/digital-land/digital-land/wiki/odp/002/images/containers.drawio.png)
+
 
 #### Interaction
 
 #### Data Collection Workflow
 
-![Data Pipelines System Context](/architecture/design/proposals/002-data-pipelines-migration/images/container-interaction-collection-workflow.drawio.png)
+![Data Pipelines System Context](/digital-land/digital-land/wiki/odp/002/images/container-interaction-collection-workflow.drawio.png)
 
 #### Digital Land Workflow
 
-![Data Pipelines System Context](/architecture/design/proposals/002-data-pipelines-migration/images/container-interaction-digital-land-workflow.drawio.png)
+![Data Pipelines System Context](/digital-land/digital-land/wiki/odp/002/images/container-interaction-digital-land-workflow.drawio.png)
 
 ### Testing
 
@@ -39,7 +40,7 @@ Coming soon.
 
 ### Code repositories
 
-![Data Pipelines System Context](/architecture/design/proposals/002-data-pipelines-migration/images/code-repositories.drawio.png)
+![Data Pipelines System Context](/digital-land/digital-land/wiki/odp/002/images/code-repositories.drawio.png)
 
 More coming soon.
 
