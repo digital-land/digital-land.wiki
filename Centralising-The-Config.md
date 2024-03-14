@@ -10,11 +10,42 @@ See the table below on what has been centralised.
 | Collection | Status | Link |
 | --- | --- | --- |
 | legislation | complete | [here](https://github.com/digital-land/legislation-collection) |
-| title boundary | In Progress | [here](https://github.com/digital-land/title-boundary-collection) |
+| title boundary | in progress | [here](https://github.com/digital-land/title-boundary-collection) |
 | national park | complete | [here](https://github.com/digital-land/national-park-collection) |
 | ancient woodland | complete | [here](https://github.com/digital-land/ancient-woodland-collection) |
 | historic england | complete | [here](https://github.com/digital-land/historic-england-collection) |
 | article 4 direction | complete | [here](https://github.com/digital-land/article-4-direction-collection) |
+| area of outstanding natural beauty | to do | [here](https://github.com/digital-land/area-of-outstanding-natural-beauty-collection) |
+| brownfield land | to do | [here](https://github.com/digital-land/brownfield-land-collection) |
+| brownfield site | to do | [here](https://github.com/digital-land/brownfield-site-collection) |
+| central activities zone | to do | [here](https://github.com/digital-land/central-activities-zone-collection) |
+| conservation area | to do | [here](https://github.com/digital-land/conservation-area-collection) |
+| developer contributions | to do | [here](https://github.com/digital-land/developer-contributions-collection) |
+| design code | to do | [here](https://github.com/digital-land/design-code-collection) |
+| organisation | to do | [here](https://github.com/digital-land/organisation-collection) |
+| document | to do | [here](https://github.com/digital-land/document-collection) |
+| flood risk zone | to do | [here](https://github.com/digital-land/flood-risk-zone-collection) |
+| green belt | to do | [here](https://github.com/digital-land/green-belt-collection) |
+| heritage coast | to do | [here](https://github.com/digital-land/heritage-coast-collection) |
+| infrastructure funding statement | to do | [here](https://github.com/digital-land/infrastructure-funding-statement-collection) |
+| infrastructure project | to do | [here](https://github.com/digital-land/infrastructure-project-collection) |
+| listed building | to do | [here](https://github.com/digital-land/listed-building-collection) |
+| local authority district | to do | [here](https://github.com/digital-land/local-authority-district-collection) |
+| local nature reserve | to do | [here](https://github.com/digital-land/local-nature-reserve-collection) |
+| local planning authority | to do | [here](https://github.com/digital-land/local-planning-authority-collection) |
+| local resilience forum boundary | to do | [here](https://github.com/digital-land/local-resilience-forum-boundary-collection) |
+| national nature reserve | to do | [here](https://github.com/digital-land/national-nature-reserve-collection) |
+| ownership status | to do | [here](https://github.com/digital-land/ownership-status-collection) |
+| parish | to do | [here](https://github.com/digital-land/parish-collection) |
+| planning permission status | to do | [here](https://github.com/digital-land/planning-permission-status-collection) |
+| planning permission type | to do | [here](https://github.com/digital-land/planning-permission-type-collection) |
+| ramsar | to do | [here](https://github.com/digital-land/ramsar-collection) |
+| region | to do | [here](https://github.com/digital-land/region-collection) |
+| site category | to do | [here](https://github.com/digital-land/site-category-collection) |
+| site of special scientific interest | to do | [here](https://github.com/digital-land/site-of-special-scientific-interest-collection) |
+| special area of conservation | to do | [here](https://github.com/digital-land/special-area-of-conservation-collection) |
+| special protection area | to do | [here](https://github.com/digital-land/special-protection-area-collection) |
+| tree preservation order | to do | [here](https://github.com/digital-land/tree-preservation-order-collection) |
 
 ## Process
 
