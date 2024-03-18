@@ -21,7 +21,7 @@ See the table below on what has been centralised.
 | central activities zone | complete | [here](https://github.com/digital-land/central-activities-zone-collection) |
 | conservation area | complete | [here](https://github.com/digital-land/conservation-area-collection) |
 | developer contributions | to do | [here](https://github.com/digital-land/developer-contributions-collection) |
-| design code | done | [here](https://github.com/digital-land/design-code-collection) |
+| design code | complete | [here](https://github.com/digital-land/design-code-collection) |
 | organisation | complete  | [here](https://github.com/digital-land/organisation-collection) |
 | document | complete | [here](https://github.com/digital-land/document-collection) |
 | flood risk zone | to do | [here](https://github.com/digital-land/flood-risk-zone-collection) |
