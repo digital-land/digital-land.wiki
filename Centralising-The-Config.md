@@ -39,8 +39,8 @@ See the table below on what has been centralised.
 | parish | to do | [here](https://github.com/digital-land/parish-collection) |
 | planning permission status | to do | [here](https://github.com/digital-land/planning-permission-status-collection) |
 | planning permission type | to do | [here](https://github.com/digital-land/planning-permission-type-collection) |
-| ramsar | to do | [here](https://github.com/digital-land/ramsar-collection) |
-| region | to do | [here](https://github.com/digital-land/region-collection) |
+| ramsar | in progress | [here](https://github.com/digital-land/ramsar-collection) |
+| region | in progress | [here](https://github.com/digital-land/region-collection) |
 | site category | to do | [here](https://github.com/digital-land/site-category-collection) |
 | site of special scientific interest | to do | [here](https://github.com/digital-land/site-of-special-scientific-interest-collection) |
 | special area of conservation | to do | [here](https://github.com/digital-land/special-area-of-conservation-collection) |
