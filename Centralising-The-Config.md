@@ -16,14 +16,14 @@ See the table below on what has been centralised.
 | historic england | complete | [here](https://github.com/digital-land/historic-england-collection) |
 | article 4 direction | complete | [here](https://github.com/digital-land/article-4-direction-collection) |
 | area of outstanding natural beauty | to do | [here](https://github.com/digital-land/area-of-outstanding-natural-beauty-collection) |
-| brownfield land | to do | [here](https://github.com/digital-land/brownfield-land-collection) |
+| brownfield land | complete | [here](https://github.com/digital-land/brownfield-land-collection) |
 | brownfield site | to do | [here](https://github.com/digital-land/brownfield-site-collection) |
 | central activities zone | to do | [here](https://github.com/digital-land/central-activities-zone-collection) |
-| conservation area | to do | [here](https://github.com/digital-land/conservation-area-collection) |
+| conservation area | complete | [here](https://github.com/digital-land/conservation-area-collection) |
 | developer contributions | to do | [here](https://github.com/digital-land/developer-contributions-collection) |
 | design code | to do | [here](https://github.com/digital-land/design-code-collection) |
-| organisation | done | [here](https://github.com/digital-land/organisation-collection) |
-| document | done | [here](https://github.com/digital-land/document-collection) |
+| organisation | complete  | [here](https://github.com/digital-land/organisation-collection) |
+| document | complete | [here](https://github.com/digital-land/document-collection) |
 | flood risk zone | to do | [here](https://github.com/digital-land/flood-risk-zone-collection) |
 | green belt | to do | [here](https://github.com/digital-land/green-belt-collection) |
 | heritage coast | to do | [here](https://github.com/digital-land/heritage-coast-collection) |
@@ -39,8 +39,8 @@ See the table below on what has been centralised.
 | parish | to do | [here](https://github.com/digital-land/parish-collection) |
 | planning permission status | to do | [here](https://github.com/digital-land/planning-permission-status-collection) |
 | planning permission type | to do | [here](https://github.com/digital-land/planning-permission-type-collection) |
-| ramsar | done| [here](https://github.com/digital-land/ramsar-collection) |
-| region | done | [here](https://github.com/digital-land/region-collection) |
+| ramsar | complete | [here](https://github.com/digital-land/ramsar-collection) |
+| region | complete | [here](https://github.com/digital-land/region-collection) |
 | site category | to do | [here](https://github.com/digital-land/site-category-collection) |
 | site of special scientific interest | to do | [here](https://github.com/digital-land/site-of-special-scientific-interest-collection) |
 | special area of conservation | to do | [here](https://github.com/digital-land/special-area-of-conservation-collection) |
