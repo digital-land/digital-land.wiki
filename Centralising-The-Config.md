@@ -31,10 +31,10 @@ See the table below on what has been centralised.
 | infrastructure project | to do | [here](https://github.com/digital-land/infrastructure-project-collection) |
 | listed building | done | [here](https://github.com/digital-land/listed-building-collection) |
 | local authority district | to do | [here](https://github.com/digital-land/local-authority-district-collection) |
-| local nature reserve | to do | [here](https://github.com/digital-land/local-nature-reserve-collection) |
+| local nature reserve | complete | [here](https://github.com/digital-land/local-nature-reserve-collection) |
 | local planning authority | to do | [here](https://github.com/digital-land/local-planning-authority-collection) |
 | local resilience forum boundary | to do | [here](https://github.com/digital-land/local-resilience-forum-boundary-collection) |
-| national nature reserve | to do | [here](https://github.com/digital-land/national-nature-reserve-collection) |
+| national nature reserve | complete | [here](https://github.com/digital-land/national-nature-reserve-collection) |
 | ownership status | to do | [here](https://github.com/digital-land/ownership-status-collection) |
 | parish | to do | [here](https://github.com/digital-land/parish-collection) |
 | planning permission status | to do | [here](https://github.com/digital-land/planning-permission-status-collection) |
