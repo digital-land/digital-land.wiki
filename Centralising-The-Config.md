@@ -17,11 +17,11 @@ See the table below on what has been centralised.
 | article 4 direction | complete | [here](https://github.com/digital-land/article-4-direction-collection) |
 | area of outstanding natural beauty | to do | [here](https://github.com/digital-land/area-of-outstanding-natural-beauty-collection) |
 | brownfield land | complete | [here](https://github.com/digital-land/brownfield-land-collection) |
-| brownfield site | to do | [here](https://github.com/digital-land/brownfield-site-collection) |
-| central activities zone | to do | [here](https://github.com/digital-land/central-activities-zone-collection) |
+| brownfield site | complete | [here](https://github.com/digital-land/brownfield-site-collection) |
+| central activities zone | complete | [here](https://github.com/digital-land/central-activities-zone-collection) |
 | conservation area | complete | [here](https://github.com/digital-land/conservation-area-collection) |
 | developer contributions | to do | [here](https://github.com/digital-land/developer-contributions-collection) |
-| design code | to do | [here](https://github.com/digital-land/design-code-collection) |
+| design code | done | [here](https://github.com/digital-land/design-code-collection) |
 | organisation | complete  | [here](https://github.com/digital-land/organisation-collection) |
 | document | complete | [here](https://github.com/digital-land/document-collection) |
 | flood risk zone | to do | [here](https://github.com/digital-land/flood-risk-zone-collection) |
