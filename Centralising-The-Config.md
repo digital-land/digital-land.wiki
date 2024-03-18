@@ -22,14 +22,14 @@ See the table below on what has been centralised.
 | conservation area | to do | [here](https://github.com/digital-land/conservation-area-collection) |
 | developer contributions | to do | [here](https://github.com/digital-land/developer-contributions-collection) |
 | design code | to do | [here](https://github.com/digital-land/design-code-collection) |
-| organisation | to do | [here](https://github.com/digital-land/organisation-collection) |
+| organisation | in progress | [here](https://github.com/digital-land/organisation-collection) |
 | document | to do | [here](https://github.com/digital-land/document-collection) |
 | flood risk zone | to do | [here](https://github.com/digital-land/flood-risk-zone-collection) |
 | green belt | to do | [here](https://github.com/digital-land/green-belt-collection) |
 | heritage coast | to do | [here](https://github.com/digital-land/heritage-coast-collection) |
 | infrastructure funding statement | to do | [here](https://github.com/digital-land/infrastructure-funding-statement-collection) |
 | infrastructure project | to do | [here](https://github.com/digital-land/infrastructure-project-collection) |
-| listed building | to do | [here](https://github.com/digital-land/listed-building-collection) |
+| listed building | in progress | [here](https://github.com/digital-land/listed-building-collection) |
 | local authority district | to do | [here](https://github.com/digital-land/local-authority-district-collection) |
 | local nature reserve | to do | [here](https://github.com/digital-land/local-nature-reserve-collection) |
 | local planning authority | to do | [here](https://github.com/digital-land/local-planning-authority-collection) |
