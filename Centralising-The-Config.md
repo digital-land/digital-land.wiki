@@ -23,7 +23,7 @@ See the table below on what has been centralised.
 | developer contributions | to do | [here](https://github.com/digital-land/developer-contributions-collection) |
 | design code | to do | [here](https://github.com/digital-land/design-code-collection) |
 | organisation | done | [here](https://github.com/digital-land/organisation-collection) |
-| document | to do | [here](https://github.com/digital-land/document-collection) |
+| document | done | [here](https://github.com/digital-land/document-collection) |
 | flood risk zone | to do | [here](https://github.com/digital-land/flood-risk-zone-collection) |
 | green belt | to do | [here](https://github.com/digital-land/green-belt-collection) |
 | heritage coast | to do | [here](https://github.com/digital-land/heritage-coast-collection) |
