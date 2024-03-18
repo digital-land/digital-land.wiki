@@ -29,7 +29,7 @@ See the table below on what has been centralised.
 | heritage coast | to do | [here](https://github.com/digital-land/heritage-coast-collection) |
 | infrastructure funding statement | to do | [here](https://github.com/digital-land/infrastructure-funding-statement-collection) |
 | infrastructure project | to do | [here](https://github.com/digital-land/infrastructure-project-collection) |
-| listed building | in progress | [here](https://github.com/digital-land/listed-building-collection) |
+| listed building | done | [here](https://github.com/digital-land/listed-building-collection) |
 | local authority district | to do | [here](https://github.com/digital-land/local-authority-district-collection) |
 | local nature reserve | to do | [here](https://github.com/digital-land/local-nature-reserve-collection) |
 | local planning authority | to do | [here](https://github.com/digital-land/local-planning-authority-collection) |
