@@ -41,10 +41,10 @@ See the table below on what has been centralised.
 | planning permission type | complete | [here](https://github.com/digital-land/planning-permission-type-collection) |
 | ramsar | complete | [here](https://github.com/digital-land/ramsar-collection) |
 | region | complete | [here](https://github.com/digital-land/region-collection) |
-| site category | to do | [here](https://github.com/digital-land/site-category-collection) |
-| site of special scientific interest | to do | [here](https://github.com/digital-land/site-of-special-scientific-interest-collection) |
-| special area of conservation | to do | [here](https://github.com/digital-land/special-area-of-conservation-collection) |
-| special protection area | to do | [here](https://github.com/digital-land/special-protection-area-collection) |
+| site category | complete | [here](https://github.com/digital-land/site-category-collection) |
+| site of special scientific interest | complete | [here](https://github.com/digital-land/site-of-special-scientific-interest-collection) |
+| special area of conservation | complete | [here](https://github.com/digital-land/special-area-of-conservation-collection) |
+| special protection area | complete | [here](https://github.com/digital-land/special-protection-area-collection) |
 | tree preservation order | to do | [here](https://github.com/digital-land/tree-preservation-order-collection) |
 
 ## Process
