@@ -33,7 +33,7 @@ See the table below on what has been centralised.
 | local authority district | complete | [here](https://github.com/digital-land/local-authority-district-collection) |
 | local nature reserve | complete | [here](https://github.com/digital-land/local-nature-reserve-collection) |
 | local planning authority | complete | [here](https://github.com/digital-land/local-planning-authority-collection) |
-| local resilience forum boundary | to do | [here](https://github.com/digital-land/local-resilience-forum-boundary-collection) |
+| local resilience forum boundary | complete | [here](https://github.com/digital-land/local-resilience-forum-boundary-collection) |
 | national nature reserve | complete | [here](https://github.com/digital-land/national-nature-reserve-collection) |
 | ownership status | complete | [here](https://github.com/digital-land/ownership-status-collection) |
 | parish | complete | [here](https://github.com/digital-land/parish-collection) |
