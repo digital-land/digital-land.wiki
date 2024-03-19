@@ -24,9 +24,9 @@ See the table below on what has been centralised.
 | design code | complete | [here](https://github.com/digital-land/design-code-collection) |
 | organisation | complete  | [here](https://github.com/digital-land/organisation-collection) |
 | document | complete | [here](https://github.com/digital-land/document-collection) |
-| flood risk zone | to do | [here](https://github.com/digital-land/flood-risk-zone-collection) |
-| green belt | to do | [here](https://github.com/digital-land/green-belt-collection) |
-| heritage coast | to do | [here](https://github.com/digital-land/heritage-coast-collection) |
+| flood risk zone | complete  | [here](https://github.com/digital-land/flood-risk-zone-collection) |
+| green belt | complete  | [here](https://github.com/digital-land/green-belt-collection) |
+| heritage coast | complete  | [here](https://github.com/digital-land/heritage-coast-collection) |
 | infrastructure funding statement | to do | [here](https://github.com/digital-land/infrastructure-funding-statement-collection) |
 | infrastructure project | to do | [here](https://github.com/digital-land/infrastructure-project-collection) |
 | listed building | complete | [here](https://github.com/digital-land/listed-building-collection) |
