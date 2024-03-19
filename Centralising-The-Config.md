@@ -30,12 +30,12 @@ See the table below on what has been centralised.
 | infrastructure funding statement | to do | [here](https://github.com/digital-land/infrastructure-funding-statement-collection) |
 | infrastructure project | to do | [here](https://github.com/digital-land/infrastructure-project-collection) |
 | listed building | complete | [here](https://github.com/digital-land/listed-building-collection) |
-| local authority district | to do | [here](https://github.com/digital-land/local-authority-district-collection) |
+| local authority district | complete | [here](https://github.com/digital-land/local-authority-district-collection) |
 | local nature reserve | complete | [here](https://github.com/digital-land/local-nature-reserve-collection) |
-| local planning authority | to do | [here](https://github.com/digital-land/local-planning-authority-collection) |
+| local planning authority | complete | [here](https://github.com/digital-land/local-planning-authority-collection) |
 | local resilience forum boundary | to do | [here](https://github.com/digital-land/local-resilience-forum-boundary-collection) |
 | national nature reserve | complete | [here](https://github.com/digital-land/national-nature-reserve-collection) |
-| ownership status | to do | [here](https://github.com/digital-land/ownership-status-collection) |
+| ownership status | complete | [here](https://github.com/digital-land/ownership-status-collection) |
 | parish | complete | [here](https://github.com/digital-land/parish-collection) |
 | planning permission status | complete | [here](https://github.com/digital-land/planning-permission-status-collection) |
 | planning permission type | complete | [here](https://github.com/digital-land/planning-permission-type-collection) |
