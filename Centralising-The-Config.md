@@ -20,7 +20,7 @@ See the table below on what has been centralised.
 | brownfield site | complete | [here](https://github.com/digital-land/brownfield-site-collection) |
 | central activities zone | complete | [here](https://github.com/digital-land/central-activities-zone-collection) |
 | conservation area | complete | [here](https://github.com/digital-land/conservation-area-collection) |
-| developer contributions | to do | [here](https://github.com/digital-land/developer-contributions-collection) |
+| developer contributions | complete | [here](https://github.com/digital-land/developer-contributions-collection) |
 | design code | complete | [here](https://github.com/digital-land/design-code-collection) |
 | organisation | complete  | [here](https://github.com/digital-land/organisation-collection) |
 | document | complete | [here](https://github.com/digital-land/document-collection) |
