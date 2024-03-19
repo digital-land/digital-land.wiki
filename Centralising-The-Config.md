@@ -36,9 +36,9 @@ See the table below on what has been centralised.
 | local resilience forum boundary | to do | [here](https://github.com/digital-land/local-resilience-forum-boundary-collection) |
 | national nature reserve | complete | [here](https://github.com/digital-land/national-nature-reserve-collection) |
 | ownership status | to do | [here](https://github.com/digital-land/ownership-status-collection) |
-| parish | to do | [here](https://github.com/digital-land/parish-collection) |
-| planning permission status | to do | [here](https://github.com/digital-land/planning-permission-status-collection) |
-| planning permission type | to do | [here](https://github.com/digital-land/planning-permission-type-collection) |
+| parish | complete | [here](https://github.com/digital-land/parish-collection) |
+| planning permission status | complete | [here](https://github.com/digital-land/planning-permission-status-collection) |
+| planning permission type | complete | [here](https://github.com/digital-land/planning-permission-type-collection) |
 | ramsar | complete | [here](https://github.com/digital-land/ramsar-collection) |
 | region | complete | [here](https://github.com/digital-land/region-collection) |
 | site category | to do | [here](https://github.com/digital-land/site-category-collection) |
