@@ -15,7 +15,7 @@ See the table below on what has been centralised.
 | ancient woodland | complete | [here](https://github.com/digital-land/ancient-woodland-collection) |
 | historic england | complete | [here](https://github.com/digital-land/historic-england-collection) |
 | article 4 direction | complete | [here](https://github.com/digital-land/article-4-direction-collection) |
-| area of outstanding natural beauty | to do | [here](https://github.com/digital-land/area-of-outstanding-natural-beauty-collection) |
+| area of outstanding natural beauty | complete | [here](https://github.com/digital-land/area-of-outstanding-natural-beauty-collection) |
 | brownfield land | complete | [here](https://github.com/digital-land/brownfield-land-collection) |
 | brownfield site | complete | [here](https://github.com/digital-land/brownfield-site-collection) |
 | central activities zone | complete | [here](https://github.com/digital-land/central-activities-zone-collection) |
