@@ -45,24 +45,13 @@ We have decided to name these new validations expectations. This new framework s
 
 ### Section 2: Expectations Module
 
-This is where we need to identify or produce a framework for these additional data validationn tests. The word framework here is used as where ever these checks/tests are applied it would be good to have similar meaningful outputs allong with commands to make them runnable in multiple environments.
+This is where we need to identify or produce a framework for these additional data validation tests. The word framework here is used as where ever these checks/tests are applied it would be good to have similar meaningful outputs along with commands to make them runnable in multiple environments.
 
-After looking around we need something very specific. The great expectations python package seemed like if would be useful but after looking at the required set-up and how difficult it is to make custom tests it seemed impractical. Hence work has been done to create our own version with similar ideals but much more customizable. We should regularly review this though as it may reduce the maintainance burden to change in the future.
+After looking around we need something very specific. The great expectations python package seemed like if would be useful but after looking at the required set-up and how difficult it is to make custom tests it seemed impractical. Hence work has been done to create our own version with similar ideals but much more customisable. We should regularly review this though as it may reduce the maintenance burden to change in the future.
 
-The main breakdown of the module is that we create checkpoints which take in a set of expected inputs (including data probably through a file path) and run. a set of expectations against that data. The responses to these will be record as expection responses and if problems are found then they. will be raised as expectation issues. 
+The main aim of the module is that we create checkpoints which take in a set of expected inputs (including data probably through a file path) and run. a set of expectations against that data. The responses to these will be record as expectation responses and if problems are found then they. will be raised as expectation issues. 
 
-#### Output Data Models
-
-The above data models show the two output tables from from running expectations. These are initial and we expect them to change but see below for the current reasoning for each field:
-
-Expectation Responses:
-
-* response_id - this should be based on the checkpoint being ran, the data it's being run on and the name of the expectation. Using these three things hopefully over time it could be tracked. It must be unique as it is the key field
-* 
-
-#### Issue scopes
-
-We will create different scopes for issues so that depending on the scope of the issue different information will be provided this will massively help when figuring out how to display issues to whoever is interested. Above you can see roughly the set of dataclasses and fields which will need to be made. Over time we'd expect hem to change
+We will need to add support for outputting expectation issues and reformat the current expectations responses.
 
 
 ### Section 3: Changes to be made and order
@@ -74,13 +63,18 @@ The above is difficult to apply at once and will be of different levels of inter
 
 #### 1: Code up and test expectations work
 
+![diagram showing hwo the classes connect to data models](https://github.com/digital-land/digital-land/blob/main/images/Data_Issues.drawio.png)
+
 The changes required of the expectations module:
-- implement issue data classes as in the above diagram for each issue scope
+- implement issue data classes as in the above diagram for each issue scope (It's more of s sketch than every field).
+- update response model to link to issues.
 - remove suite and just build checkpoints. they could in theory load from yamls but isn't needed at the minute so just use python lists
+- update so that dataset checkpoint works and is ran overnight
+- Incorporate the dataset data into digital-land-builder so that it's on datasette
 
 Use the dataset checkpoint as a starting point. build a base checkpoint with core functionality then delegate loading of expectations to the checkpoint class.
 
-#### 3: Apply converted resource checkpoint
+#### 2: Apply converted resource checkpoint
 
 ![diagram with altered flow for additional checkpoint](https://github.com/digital-land/digital-land/blob/main/images/add-converted-resource-check-point.drawio.png)
 
