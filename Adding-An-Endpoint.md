@@ -42,18 +42,19 @@ to the collection. Make a note of the location. The following columns need to be
 - `plugins` - if a plugin is required to extract that data then it can be noted here otherwise leave blank
 - `pipelines` - the pipelines that need to be ran on resources collected from this endpoint. These are equivalent to the datasets and where more than one is necessary they should be separated by `;`
 - `organisation` - the organisation which the endpoint belongs to. The name should be in [this list](https://datasette.planning.data.gov.uk/digital-land/organisation)
+- `licence` - the type of licence the data is published with. This can usually be found at the dataset's documentation url.
 
 If you haven't been given some of the above information then reach out to the data manager or tech lead for advice. You can use the below to get you started:
 
 ```text
-organisation,endpoint-url,documentation-url,start-date,pipelines,plugin
+organisation,endpoint-url,documentation-url,start-date,pipelines,plugin,licence
 ```
 
 For example 
 
 ```text
 organisation,endpoint-url,documentation-url,start-date,pipelines,plugin
-local-authority-eng:GRT,https://www.guildford.gov.uk/media/35723/Guildford-Brownfield-Register-2023/CSV/guildford_brownfieldregister_2023_10_12_rev1.csv?m=638327116385130000,https://www.guildford.gov.uk/article/25473/What-is-the-register,2023-10-12,brownfield-land,
+local-authority-eng:GRT,https://www.guildford.gov.uk/media/35723/Guildford-Brownfield-Register-2023/CSV/guildford_brownfieldregister_2023_10_12_rev1.csv?m=638327116385130000,https://www.guildford.gov.uk/article/25473/What-is-the-register,2023-10-12,brownfield-land,ogl3
 ```
 
 #### 4. run `add_endpoint_and_lookups_cmd`
@@ -69,7 +70,7 @@ As a minimum you'll need to include the path to the input csv generated in step 
 Note: collection name can be retrieved from the repository name. if your working in the `conservation-area-collection` repo then you would use `conservation-area`
 
 ```
-digital_land add-endpoints-and-lookups [INPUT-CSV-PATH] [COLLECTION_NAME]
+digital-land add-endpoints-and-lookups [INPUT-CSV-PATH] [COLLECTION_NAME]
 ```
 
 The above command will work for the default collection set-up however you can set set the location
@@ -168,18 +169,19 @@ to the collection. Make a note of the location. The following columns need to be
 - `plugins` - if a plugin is required to extract that data then it can be noted here otherwise leave blank
 - `pipelines` - the pipelines that need to be ran on resources collected from this endpoint. These are equivalent to the datasets and where more than one is necessary they should be separated by `;`
 - `organisation` - the organisation which the endpoint belongs to. The name should be in [this list](https://datasette.planning.data.gov.uk/digital-land/organisation)
+- `licence` - the type of licence the data is published with. This can usually be found at the dataset's documentation url.
 
 If you haven't been given some of the above information then reach out to the data manager or tech lead for advice. You can use the below to get you started:
 
 ```text
-organisation,endpoint-url,documentation-url,start-date,pipelines,plugin
+organisation,endpoint-url,documentation-url,start-date,pipelines,plugin,licence
 ```
 
 For example 
 
 ```text
-organisation,endpoint-url,documentation-url,start-date,pipelines,plugin
-local-authority-eng:GRT,https://www.guildford.gov.uk/media/35723/Guildford-Brownfield-Register-2023/CSV/guildford_brownfieldregister_2023_10_12_rev1.csv?m=638327116385130000,https://www.guildford.gov.uk/article/25473/What-is-the-register,2023-10-12,brownfield-land,
+organisation,endpoint-url,documentation-url,start-date,pipelines,plugin,licence
+local-authority-eng:GRT,https://www.guildford.gov.uk/media/35723/Guildford-Brownfield-Register-2023/CSV/guildford_brownfieldregister_2023_10_12_rev1.csv?m=638327116385130000,https://www.guildford.gov.uk/article/25473/What-is-the-register,2023-10-12,brownfield-land,ogl3
 ```
 
 #### 4. run `add_endpoint_and_lookups_cmd` in the config repo
@@ -191,7 +193,7 @@ As a minimum you'll need to include the path to the input csv generated in step 
 Note: collection name can be retrieved from the repository name. if your working in the `conservation-area-collection` repo then you would use `conservation-area`
 
 ```
-digital_land add-endpoints-and-lookups [INPUT-CSV-PATH] [COLLECTION_NAME] -c ./collection/[COLLECTION_NAME] -p ./pipeline/[COLLECTION_NAME]
+digital-land add-endpoints-and-lookups [INPUT-CSV-PATH] [COLLECTION_NAME] -c ./collection/[COLLECTION_NAME] -p ./pipeline/[COLLECTION_NAME]
 ```
 
 The above command will work for the config set-up however you can set set the location
