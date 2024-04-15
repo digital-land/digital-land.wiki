@@ -31,6 +31,7 @@
     - [[Retiring A Resource]]
     - [[Assigning Entities]]
     - [[Merging Entities]]
+    - [[Removing Entities]]
 - [[Key Concepts]]
 - [[Reference]]
 
