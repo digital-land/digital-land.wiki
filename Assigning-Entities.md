@@ -25,14 +25,6 @@ Note that the resource must have been processed by the pipeline for this process
 
 ---
 
----
-**Process Review**
-
-Everything else is done so it's worth reviewing this process and seeing if there's
-anyway we can improve it!
-
----
-
 ## Assigning Entities Centralised Process
 
 For our service to recognise data from a provider, it must be assigned an entity number in the lookup.csv for the collection.
@@ -40,13 +32,22 @@ This happens automatically when running the add-endpoints-and-lookups script, bu
 For instance, if an endpoint already on the system is updated with a new resource with new entries, these new entries will need to be assigned entity numbers.
 The command for this process is as follows:
 
----
-:warning: The resource will need to be downlaoded before running the below. It can be fetched from
+
+:warning: The resource will need to be downloaded before running the below. It can be fetched from
 our files.planning.data.gov.uk
----
+
+This can be done by downloading the resource directly from the CDN. Look up the correct resource ID using the [endpoint reporting table](https://datasette.planning.data.gov.uk/digital-land/reporting_latest_endpoints), and use it in a URL in this format:
+
+https://files.planning.data.gov.uk/[collection-name]-collection/collection/resource/[resource-id]
+
+For example:
+[https://files.planning.data.gov.uk/tree-preservation-order-collection/collection/resource/ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c](https://files.planning.data.gov.uk/tree-preservation-order-collection/collection/resource/ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c)
+
+You can then save it in your local config repo and use the path in the command below.
+
 
 ```
-digital-land assign-entities [PATTH_TO_RESOURCE] [COLLECTION_NAME] -p ./pipeline/[COLLECTION_NAME]
+digital-land assign-entities [PATH_TO_RESOURCE] [COLLECTION_NAME] -p ./pipeline/[COLLECTION_NAME]
 ```
 
 For example:
@@ -56,11 +57,3 @@ digital-land assign-entities collection/article-4-direction/resource/1b8ee25a45c
 
 Note that the resource must have been processed by the pipeline for this process to work. 
 
----
-
----
-**Process Review**
-
-Everything else is done so it's worth reviewing this process and seeing if there's
-anyway we can improve it!
----
