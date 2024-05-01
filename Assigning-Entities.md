@@ -33,18 +33,21 @@ For instance, if an endpoint already on the system is updated with a new resourc
 The command for this process is as follows:
 
 
-:warning: The resource will need to be downloaded before running the below. It can be fetched from
-our files.planning.data.gov.uk
+:warning: The resource will need to be downloaded before running the below.   
+
+### Downloading resource
 
 This can be done by downloading the resource directly from the CDN. Look up the correct resource ID using the [endpoint reporting table](https://datasette.planning.data.gov.uk/digital-land/reporting_latest_endpoints), and use it in a URL in this format:
 
 https://files.planning.data.gov.uk/[collection-name]-collection/collection/resource/[resource-id]
 
-For example:
+For example:  
+
 [https://files.planning.data.gov.uk/tree-preservation-order-collection/collection/resource/ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c](https://files.planning.data.gov.uk/tree-preservation-order-collection/collection/resource/ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c)
 
 You can then save it in your local config repo and use the path in the command below.
 
+### Running command
 
 ```
 digital-land assign-entities [PATH_TO_RESOURCE] [COLLECTION_NAME] -p ./pipeline/[COLLECTION_NAME]
