@@ -35,7 +35,7 @@ The command for this process is as follows:
 
 :warning: The resource will need to be downloaded before running the below.   
 
-###Downloading resource
+*Downloading resource*
 
 This can be done by downloading the resource directly from the CDN. Look up the correct resource ID using the [endpoint reporting table](https://datasette.planning.data.gov.uk/digital-land/reporting_latest_endpoints), and use it in a URL in this format:
 
@@ -47,7 +47,7 @@ For example:
 
 You can then save it in your local config repo and use the path in the command below.
 
-###Running command
+*Running command*
 
 ```
 digital-land assign-entities [PATH_TO_RESOURCE] [COLLECTION_NAME] -p ./pipeline/[COLLECTION_NAME]
