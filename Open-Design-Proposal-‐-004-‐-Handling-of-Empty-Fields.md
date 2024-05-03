@@ -1,5 +1,5 @@
 # Open Design Proposal - 004 - Handling of Empty Fields
-Author(s) - Chris Johns mailto:cjohns@scottlogic.com
+Author(s) - Chris Johns cjohns@scottlogic.com
 
 ## Introduction
 Introduction to design change, including context of decision. State briefly the user need being met.
