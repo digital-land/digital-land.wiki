@@ -1,5 +1,6 @@
-# Open Design Proposal - 00X - Title (Template)
-Author(s) - Ray Hannity (include Authors here with mailto: links)
+# Open Design Proposal - 004 - Handling of Empty Fields
+Author(s) - Chris Johns mailto:cjohns@scottlogic.com
+
 ## Introduction
 Introduction to design change, including context of decision. State briefly the user need being met.
 
