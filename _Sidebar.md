@@ -16,6 +16,7 @@
         - [[Open Design Proposal 001 - Publish service - Async]]
         - [[Open Design Proposal 002 - Data Pipelines Migration]]
         - [[Open Design Proposal ‐ 003 ‐ Data Quality Framework]]
+        - [[Open Design Proposal ‐ 004 ‐ Handling of Empty Fields]]
 
 ## Infrastructure
 
