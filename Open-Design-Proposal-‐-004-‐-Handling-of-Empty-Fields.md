@@ -1,12 +1,15 @@
 # Open Design Proposal - 004 - Handling of Empty Fields
-Author(s) - Chris Johns cjohns@scottlogic.com
+Author(s) -  [Chris Johns](mailto:cjohns@scottlogic.com)
 
 ## Introduction
-Introduction to design change, including context of decision. State briefly the user need being met.
+
+The platform currently removes empty fields from the data during processing. This is usually, but not always, the required behavior. 
+
+A scenario where this isn't the the required behavior is when a later resource has a blank end-date. See [This Ticket](https://trello.com/c/xtDuvX0z/1347-bug-nullable-fields-cannot-be-updated-to-blank)
 
 ## Status
 
-Draft | Open | Closed | On Hold
+Draft
 
  * Draft: proposal is still being authored and is not officially open for comment yet
  * Open: proposal is open for comment
@@ -15,7 +18,12 @@ Draft | Open | Closed | On Hold
 
 ## Detail
 
-### Section
+### The difference between blank and missing data
+
+One of the distinctions that needs to be made is between data that is not provided, and data that is provided as blank. An example for a CSV source is not having a column, vs having a column with an empty field.
+
+In addition, we have some fields which can be expected to be empty - such as the end-date in the above example.
+
 Detail of design section. You __might__ want to think about including:
 
 :+1: A picture of the components affected by the design. Extra marks for nicely drawn cartoon pictures.
@@ -27,12 +35,21 @@ Detail of design section. You __might__ want to think about including:
 >:-1: Pseudocode. If you find yourself writing a complex algorithm then there's a slim chance you might need this. If in doubt, don't.
 >:-1: Specification. This is about how it works (design), not about what is is (specification).
 
-#### Sub Section
-Sub section of design
 
-* Include Supporting Files, e.g. json/xml/whatever in sub folder
-* Include links to relevant repos or external resources
-* Include supporting images in sub-folder
+#### Nullable fields
+
+In order to accommodate fields that must be present, but may be blank the specification needs to extended to reflect this. This can be done by adding an additional 'nullable" attribute to the field. If this is set to true then the field can contain blank values. If set to false (or not present) the field cannot contain blank values.
+
+Blank values in a non-nullable field should be considered an issue.
+
+#### Processing empty fields in the pipeline
+
+Currently, the pipeline will remove any empty fields from the facts (done in the `FactPrunePhase`). This phase needs to be updated to take into account the nullability of the field.
+
+#### Updating to blank
+
+TBC
+
 
 ### How much detail should I put in?
 
