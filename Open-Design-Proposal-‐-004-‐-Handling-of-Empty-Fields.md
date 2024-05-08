@@ -18,17 +18,6 @@ Draft
 
 ## Detail
 
-### Detail of design section. You __might__ want to think about including:
-
-:+1: A picture of the components affected by the design. Extra marks for nicely drawn cartoon pictures.
-:+1: A description of how you are going to deploy and test the design.
-
-If you're about to include any of the following in your design, think again, then once more to be sure:
-:-1: Code. You haven't written any code yet :)
-:-1: Pseudocode. If you find yourself writing a complex algorithm then there's a slim chance you might need this. If in doubt, don't.
-:-1: Specification. This is about how it works (design), not about what is is (specification).
-
-
 ### The difference between blank and missing data
 
 One of the distinctions that needs to be made is between data that is not provided, and data that is provided as blank. An example for a CSV source is not having a column, vs having a column with an empty field.
@@ -43,7 +32,7 @@ Blank values in a non-nullable field should be considered an issue.
 
 ### Processing empty fields in the pipeline
 
-Currently, the pipeline will remove any empty fields from the facts (done in the `FactPrunePhase`). This phase needs to be updated to take into account the nullability of the field.
+Currently, the pipeline will remove any empty fields from the facts (done in the `FactPrunePhase`). This phase needs to be updated to take into account the nullability of the field. 
 
 ### Updating to blank
 
