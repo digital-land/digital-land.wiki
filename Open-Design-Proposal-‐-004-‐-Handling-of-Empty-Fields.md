@@ -32,7 +32,7 @@ Blank values in a non-nullable field should be considered an issue.
 
 ### Processing empty fields in the pipeline
 
-Currently, the pipeline will remove any empty fields from the facts (done in the `FactPrunePhase`). This phase needs to be keep these fields in.
+Currently, the pipeline will remove any empty fields from the facts (done in the `FactPrunePhase`). This phase needs to be keep these fields in. In addition, the dataset builder package excludes empty 'facts' when building the entities.
 
 ### Nullable fields in the pipeline
 
