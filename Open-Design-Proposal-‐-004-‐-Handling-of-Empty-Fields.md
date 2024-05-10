@@ -1,4 +1,3 @@
-# Open Design Proposal - 004 - Handling of Empty Fields
 Author(s) -  [Chris Johns](mailto:cjohns@scottlogic.com)
 
 ## Introduction
