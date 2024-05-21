@@ -45,4 +45,4 @@ For example if you'd like to remove historic endpoints, which have been giving a
 3. Run `digital-land retire-endpoints-and-sources {PATH_TO_CSV}`
 4. Push the adjusted endpoint and source files.
 
-Please note that the script doesn't retire resources, but this could be functionality added in an optional argument in future.
+Please note that the script doesn't retire resources, but this could be functionality added as an optional argument in future.
