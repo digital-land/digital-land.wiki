@@ -35,3 +35,15 @@ Everything else is done so it's worth reviewing this process and seeing if there
 anyway we can improve it!
 
 ---
+
+## Using the retire_endpoints_and_sources script
+There's now a script which can be used to retire endpoints and sources when given a csv of endpoints, sources and their respective collection. 
+
+1. Ensure you pull the latest version of the config repository and run `make init` to make sure you've the latest version of digital-land-python, and have a venv running.
+2. Create a csv file in the root of the config repository which contains the columns "collection", "endpoint", and "source", these are the endpoints/sources you're aiming to retire. You can create this csv however you'd like, I've found the easiest way is to create a datasette query depending on what you'd like to retire and then export it as a csv. For example if you'd like to remove historic endpoints, which have been giving a non-200 response for longer than 5 days, have not been retired, are currently giving a 400-type response, and were added over a year ago you would use this [query](https://datasette.planning.data.gov.uk/digital-land?sql=WITH+unique_endpoints+AS+%28%0D%0A++SELECT%0D%0A++++collection%2C%0D%0A++++endpoint%2C%0D%0A++++MAX%28latest_log_entry_date%29+AS+latest_200_log_entry_date%0D%0A++FROM%0D%0A++++reporting_historic_endpoints%0D%0A++WHERE%0D%0A++++%28%0D%0A++++++%22endpoint_end_date%22+is+null%0D%0A++++++OR+%22endpoint_end_date%22+%3D+%22%22%0D%0A++++%29%0D%0A++++AND+%22endpoint_entry_date%22+%3C+DATE%28%27now%27%2C+%27-1+year%27%29%0D%0A++++AND+%22status%22+LIKE+%224%25%22%0D%0A++GROUP+BY%0D%0A++++endpoint%0D%0A%29%2C%0D%0Alatest_log_entry+AS+%28%0D%0A++SELECT%0D%0A++++endpoint%2C%0D%0A++++MAX%28latest_log_entry_date%29+AS+latest_200_log_entry_date%0D%0A++FROM%0D%0A++++reporting_historic_endpoints%0D%0A++WHERE%0D%0A++++status+%3D+%27200%27%0D%0A++GROUP+BY%0D%0A++++endpoint%0D%0A%29%0D%0ASELECT%0D%0A++ue.collection%2C%0D%0A++ue.endpoint%2C%0D%0A++s.source%0D%0AFROM%0D%0A++unique_endpoints+ue%0D%0A++LEFT+JOIN+source+s+ON+ue.endpoint+%3D+s.endpoint%0D%0A++LEFT+JOIN+latest_log_entry+l+ON+ue.endpoint+%3D+l.endpoint%0D%0AWHERE%0D%0A++%28%0D%0A++++l.latest_200_log_entry_date+%3C+DATE%28%27now%27%2C+%27-5+day%27%29%0D%0A++++OR+l.latest_200_log_entry_date+IS+NULL%0D%0A++%29%0D%0AORDER+BY%0D%0A++ue.collection%2C%0D%0A++ue.endpoint%2C%0D%0A++l.latest_200_log_entry_date)
+3. Run `digital-land retire-endpoints-and-sources {PATH_TO_CSV}`
+4. Push the adjusted endpoint and source files.
+
+
+
+Please note that the script doesn't retire resources, but this could be an optional argument added in future.
