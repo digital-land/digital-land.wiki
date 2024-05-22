@@ -50,12 +50,12 @@ You can then save it in your local config repo and use the path in the command b
 **Running command**
 
 ```
-digital-land assign-entities [PATH_TO_RESOURCE] [COLLECTION_NAME] -p ./pipeline/[COLLECTION_NAME]
+digital-land assign-entities [PATH_TO_RESOURCE] [COLLECTION_NAME] -p ./pipeline/[COLLECTION_NAME] -c ./collection/[COLLECTION_NAME]
 ```
 
 For example:
 ```
-digital-land assign-entities collection/article-4-direction/resource/1b8ee25a45cf6e874e4822f2e9b0e83c01df18a73d962b4d376dae1288018b4c article-4-direction -p ./pipeline/article-4-direction
+digital-land assign-entities collection/article-4-direction/resource/1b8ee25a45cf6e874e4822f2e9b0e83c01df18a73d962b4d376dae1288018b4c article-4-direction -p ./pipeline/article-4-direction -c ./collection/article-4-direction
 ```
 
 Note that the resource must have been processed by the pipeline for this process to work. 
