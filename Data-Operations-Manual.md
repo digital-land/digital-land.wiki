@@ -14,10 +14,12 @@ a mix of code and data.
 
 ### Contents
 
-* [Centralising The Config](/data-operations-manual/centralising-config/index.html)
+* [[Centralising The Config]]
 
-* [Key Processes](/data-operations-manual/key-processes/index.html)
+* [[Key Processes]]
 
-* [Key Concepts](/data-operations-manual/key-concepts/index.html)
+* [[Key Concepts]]
 
-* [Reference](/data-operations-manual/reference/index.html)
+* [[Exchange of information between data standards and data management]]
+
+* [[Reference]]
