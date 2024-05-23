@@ -1,5 +1,5 @@
-# Open Design Proposal - 00X - Title (Template)
-Author(s) - Ray Hannity (include Authors here with mailto: links)
+Author(s) - Owen Eveleigh, Chris Cundill
+
 ## Introduction
 Introduction to design change, including context of decision. State briefly the user need being met.
 
