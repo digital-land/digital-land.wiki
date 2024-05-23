@@ -17,6 +17,7 @@
         - [[Open Design Proposal 002 - Data Pipelines Migration]]
         - [[Open Design Proposal ‐ 003 ‐ Data Quality Framework]]
         - [[Open Design Proposal ‐ 004 ‐ Handling of Empty Fields]]
+        - [[Open Design Proposal ‐ 005 ‐ Configuration Manager]]
 
 ## Infrastructure
 
