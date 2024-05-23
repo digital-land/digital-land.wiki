@@ -18,6 +18,7 @@
         - [[Open Design Proposal ‐ 003 ‐ Data Quality Framework]]
         - [[Open Design Proposal ‐ 004 ‐ Handling of Empty Fields]]
         - [[Open Design Proposal ‐ 005 ‐ Configuration Manager]]
+        - [[Open Design Proposal ‐ 006 ‐ Organisation Task Status]]
 
 ## Infrastructure
 
