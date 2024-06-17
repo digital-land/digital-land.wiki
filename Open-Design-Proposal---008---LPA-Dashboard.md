@@ -26,13 +26,13 @@ More coming soon.
 
 #### Containers
 
-![Providers System Containers](/digital-land/digital-land/wiki/odp/008/images/system-context-data-perspective.drawio.png)
+![Providers System Containers](/digital-land/digital-land/wiki/odp/008/images/containers.drawio.png)
 
 ### Data Collection Pipeline
 
 #### Code - Database
 
-![Provie](/digital-land/digital-land/wiki/odp/008/images/system-context-data-perspective.drawio.png)
+![Provie](/digital-land/digital-land/wiki/odp/008/images/code-database-performance.drawio.png)
 
 
 ## Implementation considerations
