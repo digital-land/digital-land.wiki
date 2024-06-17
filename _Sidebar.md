@@ -19,8 +19,8 @@
         - [[Open Design Proposal ‐ 004 ‐ Handling of Empty Fields]]
         - [[Open Design Proposal ‐ 005 ‐ Configuration Manager]]
         - [[Open Design Proposal ‐ 006 ‐ Organisation Task Status]]
-        - [[Open Design Proposal - 007 ‐ Decentralised Data]]
-        - [[Open Design Proposal - 008 ‐ LPA Dashboard]]
+        - [[Open Design Proposal - 007 - Decentralised Data]]
+        - [[Open Design Proposal - 008 - LPA Dashboard]]
 
 ## Infrastructure
 
