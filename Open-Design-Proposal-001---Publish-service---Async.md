@@ -4,7 +4,7 @@ Author(s) - [Chris Cundill](mailto:chris.cundill@tpximpact.com)
 
 ## Status
 
-Open
+Closed
 
 ## Introduction
 The first iteration of the Publish service offers validation of data files via an upload.  Interaction with the user
@@ -122,4 +122,5 @@ use of multiple response_detail entities for each row.
 
 ## Design Comments/Questions
 
-No feedback yet.
+Main feedback from Owen Eveleigh was to make the Publish Request API and Processor (backend) part of the platform
+system so that it can be re-used by other systems for handling large workloads asynchronously.
