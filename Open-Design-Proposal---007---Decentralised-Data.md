@@ -13,7 +13,7 @@ Coming soon.
 
 ### Overview
 
-To avoid a monolithic database, the following changes are proposed:
+To avoid building a monolithic database, the following changes are proposed:
 
  * Decentralise from the Digital Land database into specialised databases
  * Establish Organisation and Configuration databases
