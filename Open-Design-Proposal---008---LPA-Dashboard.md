@@ -60,7 +60,7 @@ and organisation combination.  The fields illustrated here were inspired by the 
 
 #### Data Strategy
 
-See the [Decentralised Data ODP](/digital-land/digital-land/wiki/Open-Design-Proposal---007---Decentralised-Data.md) to understand
+See the [Decentralised Data ODP](/digital-land/digital-land/wiki/Open-Design-Proposal---007---Decentralised-Data) to understand
 the general database strategy along with the roles and responsibilities of each database across the systems 
 of the Planning Data Service.
 
