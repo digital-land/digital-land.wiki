@@ -2,6 +2,10 @@
 
 Open
 
+## Author(s)
+
+[Chris Cundill](mailto:chris.cundill@tpximpact.com)
+
 ## Introduction
 
 ![Design Sprint Infographic](/digital-land/digital-land/wiki/odp/008/images/design-sprint.png)
