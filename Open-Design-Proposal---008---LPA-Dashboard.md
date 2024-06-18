@@ -1,7 +1,3 @@
-# Open Design Proposal 008 - LPA Dashboard
-
-Author(s) - [Chris Cundill](mailto:chris.cundill@tpximpact.com)
-
 ## Status
 
 Open
