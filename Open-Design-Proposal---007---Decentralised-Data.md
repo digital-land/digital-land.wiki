@@ -1,10 +1,10 @@
-## Author(s)
-
-[Chris Cundill](mailto:chris.cundill@tpximpact.com)
-
 ## Status
 
 Draft
+
+## Author(s)
+
+[Chris Cundill](mailto:chris.cundill@tpximpact.com)
 
 ## Introduction
 Coming soon.
