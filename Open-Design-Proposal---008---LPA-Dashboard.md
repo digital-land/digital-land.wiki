@@ -53,11 +53,14 @@ around the collection pipeline.  Such will include an organisational summary vie
 
 #### Code - Database
 
-![Provie](/digital-land/digital-land/wiki/odp/008/images/code-database-performance.drawio.png)
+The initial version of the performance database might contain a table which provides summary information for each dataset
+and organisation combination.  The fields illustrated here were inspired by the Heroku prototype and are yet to be finalised.
+
+![Data Collection Performance ERD](/digital-land/digital-land/wiki/odp/008/images/code-database-performance.drawio.png)
 
 #### Data Strategy
 
-See [Decentralised Data ODP](/digital-land/digital-land/wiki/Open-Design-Proposal-008---LPA Dashboard.md) to understand
+See the [Decentralised Data ODP](/digital-land/digital-land/wiki/Open-Design-Proposal---007---Decentralised-Data.md) to understand
 the general database strategy along with the roles and responsibilities of each database across the systems 
 of the Planning Data Service.
 
