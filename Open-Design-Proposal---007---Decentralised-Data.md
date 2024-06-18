@@ -1,6 +1,6 @@
-# Open Design Proposal 007 - Decentralised Data Model
+## Author(s)
 
-Author(s) - [Chris Cundill](mailto:chris.cundill@tpximpact.com)
+[Chris Cundill](mailto:chris.cundill@tpximpact.com)
 
 ## Status
 
