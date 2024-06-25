@@ -184,6 +184,22 @@ organisation,endpoint-url,documentation-url,start-date,pipelines,plugin,licence
 local-authority-eng:GRT,https://www.guildford.gov.uk/media/35723/Guildford-Brownfield-Register-2023/CSV/guildford_brownfieldregister_2023_10_12_rev1.csv?m=638327116385130000,https://www.guildford.gov.uk/article/25473/What-is-the-register,2023-10-12,brownfield-land,ogl3
 ```
 
+**Note**: When adding an endpoint that feeds into separate datasets or pipelines, the pipeline field in csv file should be formatted as 
+follows
+```text
+pipelines
+dataset1;dataset2
+```
+
+For example 
+
+```text
+pipelines
+article-4-direction;article-4-direction-area
+```
+
+When handling this type of endpoint, it may be necessary to use separate columns as **reference** field. In such cases, add a column mapping for the dataset in the **column.csv** file.
+
 #### 4. run `add_endpoint_and_lookups_cmd` in the config repo
 
 Run the following command from inside the repository with the virtual env created in step 2 activated.
