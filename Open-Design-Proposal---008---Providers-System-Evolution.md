@@ -11,8 +11,8 @@ Open
 ![Design Sprint Infographic](/digital-land/digital-land/wiki/odp/008/images/design-sprint.png)
 
 During a design sprint held in May 2024, the Providers team of the Planning Data Service programme dreamed about what 
-new services could be delivered to enable Providers to publish their planning and housing data onto the Planning Data
-Platform.
+new services could be delivered to enable Data Providers to publish their planning and housing data onto the Planning 
+Data Platform.
 
 ![Design Sprint journey](/digital-land/digital-land/wiki/odp/008/images/journey.png)
 
@@ -27,24 +27,28 @@ The clickable prototype is available on Heroku:
 
 [Design Sprint Prototype on Heroku](https://design-sprint-prototype-8e5ca5d98540.herokuapp.com/overview/start)
 
+The Mural board which captures the output of the design sprint is here:
+
+https://app.mural.co/t/mhclg2837/m/mhclg2837/1710195433696/074cb0883565580ec5a3f17063526a3375cdd207?wid=0-1716536957786
+
 ## Detail
 
 ### Overview
 
 To service the needs of LPAs to manage the publication of their datasets, the following changes are proposed:
 
- * A new "LPA Dashboard" web application in the Provider Service system
+ * A new "Providers" web application in the Provider Service system
  * A new "Performance" database and API in the Data Collection Pipeline system
 
-
-Naming of the new web application still needs some refinement, as will the exact user journeys.  Nevertheless, the prototyped
+Naming of the new web application might need some refinement, as will the exact user journeys.  Nevertheless, the prototyped
 features provide enough information to think about the next architectural evolution of the Providers service.
 
 ### Provider Service
 
-The Provider Service will be expanded with a NodeJS/Express frontend web app to fulfil user needs around providing datasets.
-A Redis session store will enable horizontal scaling of the service, while a Postgres database will store tracking data
-for any dataset tasks that are offered to users.
+The Provider Service will be expanded with a NodeJS/Express frontend web app to fulfil user needs around providing 
+datasets.  The existing Publish (Check) service will be merged into this new frontend app.
+The existing Redis session store, currently serving the Publish service, will be utilised to enable horizontal scaling 
+of the service, while a Postgres database will store tracking data for any dataset tasks that are offered to users.
 
 #### Containers
 
@@ -73,10 +77,12 @@ of the Planning Data Service.
 
 * New AWS resources will need to be provisioned for:
 
-    * LPA Dashboard
-        * Create ECS Service to run on Fargate   
-    *  Performance Database (Postgres on AWS RDS Aurora)
-        * Create empty database and app users for Publish Request API
+    * Providers Frontend
+        * Create ECS Service to run on Fargate
+    * Retire Publish (Check) frontend 
+        * Currently runs on EC2 compute via ECS
+    * Performance Database (Postgres on AWS RDS Aurora)
+          * Create empty database and app users for Publish Request API
     *  Performance API
         * Create ECS Service to run on Fargate
 
