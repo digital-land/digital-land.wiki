@@ -82,8 +82,8 @@ of the Planning Data Service.
     * Retire Publish (Check) frontend 
         * Currently runs on EC2 compute via ECS
     * Performance Database (Postgres on AWS RDS Aurora)
-          * Create empty database and app users for Publish Request API
-    *  Performance API
+        * Create empty database and app users for Publish Request API
+    *Performance API
         * Create ECS Service to run on Fargate
 
 * New code repositories, GitHub pipelines, ECR image repositories and ECS tasks will be needed for:
