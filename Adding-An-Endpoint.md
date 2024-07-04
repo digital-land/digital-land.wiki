@@ -44,6 +44,8 @@ to the collection. Make a note of the location. The following columns need to be
 - `organisation` - the organisation which the endpoint belongs to. The name should be in [this list](https://datasette.planning.data.gov.uk/digital-land/organisation)
 - `licence` - the type of licence the data is published with. This can usually be found at the dataset's documentation url.
 
+> Please note that in some cases LPAs can give us tree and TPZ data within one endpoint. You can find this out by checking the zone-type/tree-preservation-zone-type column which is often given. This will either be area or individual corresponding to TPZ and Tree data respectively.
+
 If you haven't been given some of the above information then reach out to the data manager or tech lead for advice. You can use the below to get you started:
 
 ```text
