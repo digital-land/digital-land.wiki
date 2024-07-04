@@ -31,7 +31,7 @@ The above [picture](https://github.com/digital-land/digital-land/blob/main/image
 - a value is transformed/changed when we beleive we can fix/improve the quality of the data. E.g. We convert the CRS
 - a data point/value is removed because we beleive the data is incorrect e.g. a geometry is outside of an appropriate bounding box
 
-There are a few limitations associated with this and it may not be capable of handling the requirements of the publish and management teams. For example:
+There are a few limitations associated with this and it may not be capable of handling the requirements of the providers and management teams. For example:
 - It probably isn't an appropriate place to record problems in the data that aren't fixed or removed. For example missing fields. It could raise this as a warning but it would imply that it is making a transformation.
 - If a validation/check needs access to multiple rows (like duplication checks) then right now the pipeline only accesses data row by. row
 - what if there is a critical error with the data and no further processing should be done.
@@ -78,7 +78,7 @@ Use the dataset checkpoint as a starting point. build a base checkpoint with cor
 
 ![diagram with altered flow for additional checkpoint](https://github.com/digital-land/digital-land/blob/main/images/add-converted-resource-check-point.drawio.png)
 
-we will need to run expectations on the csv that is a converted version of the providers data. This will allow us to run checks and raise problems that can be directly connected to the data provided by them. These checks would be ran in both the pipeline and the publish tool.
+we will need to run expectations on the csv that is a converted version of the providers data. This will allow us to run checks and raise problems that can be directly connected to the data provided by them. These checks would be ran in both the pipeline and the check tool.
 
 As you can see from the above I think it will be worth altering the pipeline for this checkpoint. Right now the mapping phase takes place after the file is converted and read in row-by-row. First of all this checkpoint needs to take place before the streaming begins so that if checks fail with an error than the pipeline is stopped also so that the checkpoint has access to the entire file. To write consistent checks that take into account the changed column names from the mapping phase it would be best to be able to do it before the checks are ran.
 

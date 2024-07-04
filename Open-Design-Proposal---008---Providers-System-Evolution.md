@@ -46,8 +46,8 @@ features provide enough information to think about the next architectural evolut
 ### Provider Service
 
 The Provider Service will be expanded with a NodeJS/Express frontend web app to fulfil user needs around providing 
-datasets.  The existing Publish (Check) service will be merged into this new frontend app.
-The existing Redis session store, currently serving the Publish service, will be utilised to enable horizontal scaling 
+datasets.  The existing Check service will be merged into this new frontend app.
+The existing Redis session store, currently serving the Check service, will be utilised to enable horizontal scaling 
 of the service, while a Postgres database will store tracking data for any dataset tasks that are offered to users.
 
 #### Containers
@@ -79,11 +79,11 @@ of the Planning Data Service.
 
     * Providers Frontend
         * Create ECS Service to run on Fargate
-    * Retire Publish (Check) frontend 
+    * Retire Check frontend (lpa-validator-fe)
         * Currently runs on EC2 compute via ECS
     * Performance Database (Postgres on AWS RDS Aurora)
-        * Create empty database and app users for Publish Request API
-    *Performance API
+        * Create empty database and app users for Performance API
+    * Performance API
         * Create ECS Service to run on Fargate
 
 * New code repositories, GitHub pipelines, ECR image repositories and ECS tasks will be needed for:
@@ -92,8 +92,6 @@ of the Planning Data Service.
         * Service should be able to migrate/mange own database schema
         * No need for CloudFront distribution
         * Internal load balancer sufficient
-    * Publish Request Processor
-        * No need for CloudFront distribution nor a load balancer
 
 
 ## Design Comments/Questions

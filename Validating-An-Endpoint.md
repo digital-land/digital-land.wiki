@@ -5,7 +5,7 @@ affect the current validation process. See for a list of collections that we are
 
 
 The main way to validate endpoints is by using the endpoint checker. This is a jupyter notebook in the [jupyter analysis repo](https://github.com/digital-land/jupyter-analysis).
-There is also the [publish tool](https://publish.staging.planning.data.gov.uk) (staging version to let LPAs use the production one).
+There is also the [check tool](https://check.planning.data.gov.uk).
 
 ## Endpoint Checker
 

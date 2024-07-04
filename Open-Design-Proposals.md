@@ -14,7 +14,7 @@ to proactively draw attention from people from various disciplines (e.g. dev, op
 ## Index
 
 | Number | Title                                                                                              | Status | Review by |
-| ------ | -------------------------------------------------------------------------------------------------- | ------ | --------- |
-| 001    | [Publish service - Async](/architecture/design/proposals/001-publish-async/index.html)             | Open   | 23/02/24  |
+| ------ |----------------------------------------------------------------------------------------------------| ------ | --------- |
+| 001    | [Check service - Async](/architecture/design/proposals/001-check-async/index.html)                 | Open   | 23/02/24  |
 | 001    | [Data Pipelines Migration](/architecture/design/proposals/002-data-pipelines-migration/index.html) | Draft  | -  |
 

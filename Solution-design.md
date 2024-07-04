@@ -8,4 +8,4 @@ The solution architecture for the Planning Data Service has been modelled using 
 
  * [Data Pipelines](/architecture/design/latest/data-pipelines/index.html)
  * [Planning Data Platform](/architecture/design/latest/planning-data-platform/index.html)
- * [Publish service](/architecture/design/latest/publish-service/index.html)
+ * [Providers service](/architecture/design/latest/providers-service/index.html)
