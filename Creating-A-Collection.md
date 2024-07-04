@@ -61,9 +61,8 @@ anyway we can improve it!
 This is needed when adding a dataset that doesn't belong to one of the collections
 that already exist.
 
----
+
 **NOTE:** these instructions are out of date as of 2024-07-04. There are some extra steps involving creating a new repo which need adding
----
 
 
 #### 1. Ensure the collection is noted in the specification
