@@ -69,15 +69,18 @@ that already exist.
 
 Not doing this won't result in any specific errors but it should be done to ensure that the list of collections in the specification is up to date. This should be done with some visiability from the standards team
 
-#### 2. Create Collection and Pipeline folders in repo
+#### 2. Create collection repo 
+Create a new collection named after the dataset you wish to add. A template for the collection repository can be found here (https://github.com/digital-land/collection-template). IMPORTANT: The name of the collection must end with "-collection". For example, the "article-4-direction" dataset would need to be called "article-4-direction-collection". Failing to do this will cause issues in the pipeline.
+
+#### 3. Create Collection and Pipeline folders in repo
 
 The config repo currently contains collection and pipeline folders for each unique collection held within the pipeline. When adding the collection simply create folders named as they are displayed in the specification
 
-#### 3. Add relevant files
+#### 4. Add relevant files
 
-Update the new collection folders by adding in the relevant files which are required of the pipeline ie in the collection folder you would have endpoint.csv, old-resource.csv and source.csv. And in the pipeline folder you will have the relevant configuration files.
+Update the new collection folders by adding in the relevant files which are required of the pipeline ie in the collection folder you would have: endpoint.csv, old-resource.csv and source.csv. And in the pipeline folder you will have the relevant configuration files. These include: column.csv, combine.csv, concat.csv, convert.csv, default-value.csv, default.csv, filter.csv, lookup.csv, old-entity.csv, patch.csv, skip.csv and transform.csv.  
 
-#### 4. Add endpoints, edit pipeline config files and test locally.
+#### 5. Add endpoints, edit pipeline config files and test locally.
 
 This is where you need to get the pipeline running locally. see our other
 processes on this page for how to add data
