@@ -188,7 +188,7 @@ local-authority-eng:GRT,https://www.guildford.gov.uk/media/35723/Guildford-Brown
 
 **Handling Combined Endpoints** 
 
-When adding an endpoint that feeds into separate datasets or pipelines, the pipeline field in import.csv file should be formatted to contain both datasets as 
+When adding an endpoint that feeds into separate datasets or pipelines, the pipeline field in the import.csv file should be formatted to contain both datasets as 
 follows:
 ```text
 pipelines
@@ -203,8 +203,8 @@ article-4-direction;article-4-direction-area
 ```
 
 When handling this type of endpoint, two possible scenarios may arise.
-1. It may be necessary to use separate columns as a **reference** field for each dataset. In such cases, add a column mapping for each dataset contained in the endpoint within the **column.csv** file.
-2. For scenarios where the endpoint includes a column that determines the dataset, use **filter.csv** file. For example, a TPZ endpoint which contains TPZ and Tree data may contain a field named "tree-preservation-zone-type" (or similar). Within this field will be values indicating which dataset the row is part of, for example the value may be "individual" (the tree dataset) or "area" (the TPZ dataset). For each dataset, add a row containing the correct dataset, the resource hash, the field which determines the dataset (i.e. tree-preservation-zone-type) and the pattern (i.e. "individual") which identifies the dataset.
+1. It may be necessary to use separate columns as a **reference** field for each dataset. In such cases, add a column mapping for each dataset contained within the endpoint in the **column.csv** file.
+2. For scenarios where the endpoint includes a column that determines the dataset, use the **filter.csv** file. For example, a TPZ endpoint which contains TPZ and Tree data may contain a field named "tree-preservation-zone-type" (or similar). Within this field will be values indicating which dataset the row is part of, for example the value may be "individual" (the tree dataset) or "area" (the TPZ dataset). For each dataset, add a row containing the correct dataset, the resource hash, the field which determines the dataset (i.e. tree-preservation-zone-type) and the pattern (i.e. "individual") which identifies the dataset.
 
 
 #### 4. run `add_endpoint_and_lookups_cmd` in the config repo
