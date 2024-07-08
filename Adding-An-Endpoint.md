@@ -186,9 +186,9 @@ organisation,endpoint-url,documentation-url,start-date,pipelines,plugin,licence
 local-authority-eng:GRT,https://www.guildford.gov.uk/media/35723/Guildford-Brownfield-Register-2023/CSV/guildford_brownfieldregister_2023_10_12_rev1.csv?m=638327116385130000,https://www.guildford.gov.uk/article/25473/What-is-the-register,2023-10-12,brownfield-land,ogl3
 ```
 
-**Handling Denormalised Endpoints** 
+**Handling Combined Endpoints** 
 
-When adding an endpoint that feeds into separate datasets or pipelines, the pipeline field in csv file should be formatted as 
+When adding an endpoint that feeds into separate datasets or pipelines, the pipeline field in import.csv file should be formatted to contain both datasets as 
 follows:
 ```text
 pipelines
