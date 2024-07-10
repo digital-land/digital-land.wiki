@@ -24,7 +24,17 @@ performance tests allow us to focus on optimising a particular part of a process
 
 there are number of ways to structure tests inside of a repository and elsewhere which help tests stay manageable, enabling developers to easier pick up and change the codebase. We have decided to used a standard structure for the majority of our repositories to aid in this. This is not the only way you can structure tests but by being consistent it is easier to work on different areas of our system.
 
-In all of our repos tests are stored in the root in a folder called tests. 
+In all of our repos tests are stored in the root in a folder called tests and all the project code should be stored in a different folder in the root directory. E.g. For a python based application:
+
+```
+app
+  - routers
+    - example_1.py
+  - example_2.py
+tests
+  - unit
+  - integration
+```
 
 ### Unit & Integration Tests
 
