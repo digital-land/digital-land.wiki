@@ -38,7 +38,26 @@ tests
 
 ### Unit & Integration Tests
 
-Both unit and integration tests focus on testing a piece of code, whether than be a large function running a complex set of tasks or a tiny function applying a simple bit. of business logic. Beca
+Both unit and integration tests focus on testing a piece of code, whether than be a large function running a complex set of tasks or a tiny function applying a simple bit of logic. Hence the structure of these directories should exactly match that of the application/package directory.
+
+```
+app
+  - functions
+    - functions_1.py
+  - functions_2.py
+tests
+  - unit
+    - functions
+      - test_functions_2.py
+    - test_fucntions_2.py
+  - integration
+    - functions
+      - test_functions_2.py
+    - test_fucntions_2.py
+```
+There may be files missing if there's no relevant functions for unit testing and/or integration testing in the files.
+
+###
 
 
 
