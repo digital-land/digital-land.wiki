@@ -19,13 +19,8 @@ Every programmer knows they should write tests for their code. Few do. The unive
 
 Best Practices By subject
 
-* Testing
+* [Testing](https://github.com/digital-land/digital-land/wiki/Best-Practices-%E2%80%90-Testing)
 * Pull Requests & Ticketing
-* Code Quality & PRs
-
-Best Practices By Language
-
-* Python
-* JavaScript
-* Bash
-* Terraform HCL
+* Code Quality
+* Security
+* Quality Assurance
