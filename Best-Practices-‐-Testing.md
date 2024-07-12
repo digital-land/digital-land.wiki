@@ -55,9 +55,21 @@ tests
       - test_functions_2.py
     - test_fucntions_2.py
 ```
-There may be files missing if there's no relevant functions for unit testing and/or integration testing in the files.
+There may be test files missing if there's no relevant functions for unit testing and/or integration testing in the files.
 
-###
+### Acceptance Tests
+
+Acceptance tests will be based on the acceptance criteria of work that is given to us. This should and often will be written from the perspective of a user or a process using the code and hence may contain multiple steps hitting various bits of applications or code bases. Because of this the test directory doesn't have a prescribed structure. Where possible it is best to organise by feature and/or user story.
+
+```
+app
+  - functions
+    - functions_1.py
+  - functions_2.py
+tests
+  - acceptance
+```
+
 
 
 
