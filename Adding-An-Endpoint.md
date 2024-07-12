@@ -204,7 +204,7 @@ article-4-direction;article-4-direction-area
 
 When handling this type of endpoint, two possible scenarios may arise.
 1. It may be necessary to use separate columns as a **reference** field for each dataset. In such cases, add a column mapping for each dataset contained within the endpoint in the **column.csv** file.
-2. For scenarios where the endpoint includes a column that determines the dataset, use the **filter.csv** file. For example, a TPZ endpoint which contains TPZ and Tree data may contain a field named "tree-preservation-zone-type" (or similar). Within this field will be values indicating which dataset the row is part of, for example the value may be "individual" (the tree dataset) or "area" (the TPZ dataset). For each dataset, add a row containing the correct dataset, the resource hash, the field which determines the dataset (i.e. tree-preservation-zone-type) and the pattern (i.e. "individual") which identifies the dataset.
+2. For scenarios where the endpoint includes a column that determines the dataset, use the **filter.csv** file. For example, a TPZ endpoint which contains TPZ and Tree data may contain a field named "tree-preservation-zone-type" (or similar). Within this field will be values indicating which dataset the row is part of, for example the value may be "individual" (the tree dataset) or "area" (the TPZ dataset). For each dataset, add a row containing the correct dataset, the resource hash (*N.B.* Not the endpoint hash, as this shouldn't have been added by this point), the field which determines the dataset (i.e. tree-preservation-zone-type) and the pattern (i.e. "individual") which identifies the dataset.
 
 
 #### 4. run `add_endpoint_and_lookups_cmd` in the config repo
