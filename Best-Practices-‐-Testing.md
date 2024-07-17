@@ -84,4 +84,24 @@ As with anything there are additional complexities for each language. Below atte
 The majority of our codebase is python orientated and hence testing in python is essential. The key frameworks/pakages we use are:
 
 * `pytest` - this is used consistently as the main framework to run tests. `pytest` allows us to use assertions which make the tests more readable than the standard python `unittest` framework. It's extremely common for this to. be. used to test. python code. It's fixtures make it much easier to deal with test dependencies and it has loads of extensions for different python frameworks.
+* `playwright` -  this is available for multiple languages. It helps us write acceptance tests which interact with our applications as a user would. This helps us ensure that changes do not break user journeys.
+
+#### Structuring a python test file
+
+We covered structuring a test directory above, for keeping files tidy and consistent we explain how to structure a python test file. 
+
+For a python file `application/functions/function_1.py`:
+
+```
+def add_function(a,b):
+    return a + b
+```
+the associaed test fille `tests/unit/functions/test_function_1.py`
+
+```
+def test_add_function_add_two_numbers():
+```
+
+Each function will represent a single test
+
 
