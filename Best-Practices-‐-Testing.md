@@ -34,6 +34,7 @@ app
 tests
   - unit
   - integration
+  ...
 ```
 
 ### Unit & Integration Tests
@@ -68,6 +69,9 @@ app
   - functions_2.py
 tests
   - acceptance
+    - feature_1
+      - test_user_story_1.py
+    - test_user_story_2.py
 ```
 
 
