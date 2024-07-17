@@ -75,5 +75,13 @@ tests
 ```
 
 
+## Testing Information By Language
 
+As with anything there are additional complexities for each language. Below attempts to outline some general practices we have for each language
+
+### Python
+
+The majority of our codebase is python orientated and hence testing in python is essential. The key frameworks/pakages we use are:
+
+* `pytest` - this is used consistently as the main framework to run tests. `pytest` allows us to use assertions which make the tests more readable than the standard python `unittest` framework. It's extremely common for this to. be. used to test. python code. It's fixtures make it much easier to deal with test dependencies and it has loads of extensions for different python frameworks.
 
