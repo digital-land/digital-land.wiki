@@ -6,14 +6,14 @@ two sets of instructions below depending on whether we have centralised the file
 altering. See for a list of collections that we are working on.
 ---
 
-## non-centralised instructtions
+## non-centralised instructions
 
 This is needed when adding a dataset that doesn't belong to one of the collections
 that already exist.
 
 #### 1. Ensure the collection is noted in the specification
 
-Not doing this won't result in any specific errors but it should be done to ensure that the list of collections in the specification is up to date. This should be done with some visiability from the standards team
+Not doing this won't result in any specific errors but it should be done to ensure that the list of collections in the specification is up to date. This should be done with some visibility from the standards team
 
 #### 2. Use the [collection-template](https://github.com/digital-land/collection-template) to create a repository
 
@@ -56,14 +56,14 @@ anyway we can improve it!
 
 ---
 
-## centralised instructtions
+## centralised instructions
 
 This is needed when adding a dataset that doesn't belong to one of the collections
 that already exist.
 
 #### 1. Ensure the collection is noted in the specification
 
-Not doing this won't result in any specific errors but it should be done to ensure that the list of collections in the specification is up to date. This should be done with some visiability from the standards team
+Not doing this won't result in any specific errors but it should be done to ensure that the list of collections in the specification is up to date. This should be done with some visibility from the standards team
 
 #### 2. Create collection repo 
 Create a new collection named after the dataset you wish to add. A template for the collection repository can be found here (https://github.com/digital-land/collection-template). IMPORTANT: The name of the collection must end with "-collection". For example, the "article-4-direction" dataset would need to be called "article-4-direction-collection". Failing to do this will cause issues in the pipeline.
