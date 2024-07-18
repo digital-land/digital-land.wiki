@@ -68,9 +68,9 @@ Not doing this won't result in any specific errors but it should be done to ensu
 #### 2. Create collection repo 
 Create a new collection named after the dataset you wish to add. A template for the collection repository can be found here (https://github.com/digital-land/collection-template). IMPORTANT: The name of the collection must end with "-collection". For example, the "article-4-direction" dataset would need to be called "article-4-direction-collection". Failing to do this will cause issues in the pipeline.
 
-#### 3. Create Collection and Pipeline folders in repo
+#### 3. Create Collection and Pipeline folders in [config repo](https://github.com/digital-land/config)
 
-The config repo currently contains collection and pipeline folders for each unique collection held within the pipeline. When adding the collection simply create folders named as they are displayed in the specification
+The [config repo](https://github.com/digital-land/config) currently contains collection and pipeline folders for each unique collection held within the pipeline. When adding the collection simply create folders named as they are displayed in the specification
 
 #### 4. Add relevant files
 
