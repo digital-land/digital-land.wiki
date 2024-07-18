@@ -88,7 +88,7 @@ The majority of our codebase is python orientated and hence testing in python is
 
 #### Structuring a python test file
 
-We covered structuring a test directory above, for keeping files tidy and consistent we explain how to structure a python test file. 
+We covered structuring a test directory above, for keeping files tidy and consistent we explain how to structure a python test file. This is primarily aimed at unit & integration tests where each. tests focusses on a specific function or method but there may be some useful parts for acceptance tests.
 
 For a python file `application/functions/function_1.py`:
 
@@ -102,6 +102,35 @@ the associaed test fille `tests/unit/functions/test_function_1.py`
 def test_add_function_add_two_numbers():
 ```
 
-Each function will represent a single test
+Each function will represent a single test and must begin with test for `pytest` to pick it up. the function name should always represent what the test is attempting to do. For unit & integration tests of functions this should always be the format `test_<function name>_<behaviour>` where the behaviour is what you're testing the function does.
+
+When testing class methods this should be `test_<method name>_<behaviour>` if there are multiple classes in the file being with. the same method name then we suggest structuring them into classes, this is purely an organisational thing there aren't any. other advatages to using test classes with pytest because of the fixtures system.
+
+E.g. if you had a module `application/classes.py`:
+
+```
+class ClassOne:
+    def process(self):
+        print('do something')
+        return
+
+class ClassTwo:
+    def process(self):
+        print('do something else')
+        return
+
+```
+
+Then to structure the test file `tests/unit/test_classes.py`:
+
+```
+class TestClassOne:
+    def test_process_test_something(self):
+        .....
+
+class TestClassTwo:
+    def test_process_test_something_else(self):
+        .....
+```
 
 
