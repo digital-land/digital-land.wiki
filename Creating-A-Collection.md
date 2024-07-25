@@ -65,8 +65,12 @@ that already exist.
 
 Not doing this won't result in any specific errors but it should be done to ensure that the list of collections in the specification is up to date. This should be done with some visibility from the standards team
 
+:warning: add in a link to an example specification here and make the collection field clear. Also need to make sure a specification even exists beforehand.
+
 #### 2. Create collection repo 
 Create a new collection named after the dataset you wish to add. A template for the collection repository can be found here (https://github.com/digital-land/collection-template). IMPORTANT: The name of the collection must end with "-collection". For example, the "article-4-direction" dataset would need to be called "article-4-direction-collection". Failing to do this will cause issues in the pipeline.
+
+:warning: is the collection-template here up to date? Also, at what point do we test building this collection locally? After step 5?
 
 #### 3. Create Collection and Pipeline folders in [config repo](https://github.com/digital-land/config)
 
