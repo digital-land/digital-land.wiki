@@ -4,7 +4,13 @@
 
 ## [[Developer Best Practices]]
 
+### By Subject
+
 - [Testing](https://github.com/digital-land/digital-land/wiki/Best-Practices-%E2%80%90-Testing)
+
+### How-to Guides
+
+- install python 3.8 on linux
 
 ## Architecture
 
@@ -48,4 +54,3 @@
 
 ## Working with LPA GIS Systems
 
-## How-to Guides
