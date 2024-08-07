@@ -47,6 +47,7 @@
     - [[Assigning Entities]]
     - [[Merging Entities]]
     - [[Removing Entities]]
+    - [Publish A Jupyter Notebook](https://github.com/digital-land/digital-land/wiki/Publish-A-Jupyter-Notebook)
 - [[Key Concepts]]
 - [[Reference]]
 
