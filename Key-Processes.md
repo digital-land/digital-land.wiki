@@ -15,3 +15,5 @@ The set of processes are as follows:
 • [[Retiring A Resource]]
 
 • [[Assigning Entities]]
+
+• [Publish A Jupyter Notebook](https://github.com/digital-land/digital-land/wiki/Publish-A-Jupyter-Notebook)
