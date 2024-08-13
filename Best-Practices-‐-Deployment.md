@@ -36,15 +36,10 @@ Once the PR has been approved the code is ready to be merged into main!
 
 **Note** - Failing tests should stop merges into main. If this is not the case please reach out to the infra team to improve the CI/CD pipeline!
 
-Step 4: Monitor staging deployment and get an admin to deploy to prod
+### Step 4: Monitor staging deployment and get an admin to deploy to prod
 
+When you merge into main the continuous integration pipeline will be triggered and it will automatically publish images to both the. development and staging ECR repositories. Once these actions are complete AWS CodeDeploy will take these images and use a blue-green deployment to replace the old containers with the new ones.
 
+The status of these deployments will be sent to our notifications slack channel. You should monitor the staging message to ensure that. the deployment went through correctly and isn't rolled back. Once it's in thee nvironment you should do some brief manual tests.
 
-
-
-
-* Deploying to the Development Environment - allows a developer to push more experimental code from the branch they are developing on to test it out
-* Deploying to the Development, Staging and Production Environment - when a branch is merged into main there is a process that ensures it is deployed to development and staging before finally being released to production.
-
-### Deploying to development
 
