@@ -582,3 +582,34 @@ and expected responses.
 - The approach may prove too simplistic and need replacing with something better suited to the purpose.
 - The first tests will be based on the FastAPI framework. If we later decide to use another framework,
 the tests will extensive re-factoring to continue working
+
+
+## 20. Use AWS Synthetics Canaries as smoke tests platform
+Date: 2024-08-16
+#### Status
+Pending
+
+#### Context
+We want to perform smoke tests against our applications which run on the Digital Planning Service in order to proactively
+check for any problems.  We want to be aware of any problems and provide resolution before our customers are affected.
+
+#### Decision
+We will develop smoke tests in Python/Selenium which run on the AWS Synthetics Canaries platform.
+
+The smoke tests will run during blue/green deployments performed by AWS CodeDeploy via ECS.  They can also be optionally
+tiggered on a schedule.
+
+The tests will focus on:
+- validating that correct messages produce valid,
+  and expected responses.
+- validating that incorrect messages produce a suitable error response
+
+#### Consequences
+- Running AWS Synthetics Canaries tests locally without AWS access is not easy and was only partially achieved in a
+recent spike (see https://github.com/digital-land/synthetics-canary-local-debugging-sample and
+https://github.com/digital-land/synthetics-canary-local-debugging-sample/blob/main/python-canary/README.md)
+  - It will be necessary to find a simpler solution using pytest, either using mocks/stubs or some bridge to a solution
+  that can run the tests locally.
+- We will probably want to separate these new smoke tests from our existing uptime tests which run as AWS Canaries every
+10 minutes
+  - They don't have the same goals and it does not seem to make much sense to keep checking for smoke so frequently
