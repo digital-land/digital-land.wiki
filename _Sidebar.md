@@ -43,6 +43,22 @@
 ## Infrastructure
 
 ## [[Data Operations Manual]]
+- Explanation
+    - Key Concepts
+        - [[Pipeline Processes]]
+        - [[Pipeline Configuration]]
+        - [[Organisation and Provision]]
+        - [[Specification]]
+        - [[Data quality needs]]
+    - Operational Procedures
+        - Adding
+            - [[Adding a New Dataset]]
+            - [[Adding a New Endpoint]]
+        - Validating
+        - Maitaning
+        - Retiring
+- How-To Guides
+- Tutorials
 
 - [[Centralising The Config]]
 - [[Key Processes]]
