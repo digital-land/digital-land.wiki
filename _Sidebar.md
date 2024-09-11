@@ -60,7 +60,7 @@
 - How-To Guides
 - Tutorials
     - [[Adding Data]]
-    - [[Maintaing Data]]
+    - [[Maintaining Data]]
     - [[Monitoring Data Quality]]
 
 - [[Centralising The Config]]
