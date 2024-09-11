@@ -2,7 +2,15 @@
 
 - [[Home]]
 
-## [[Developer Best Practices]]
+## Development
+- Explanation
+    - [[Developer Best Practices]]
+    - [[Onboarding]]
+    - [[Best Practices Deployment]]
+    - [[Best Practices Testing]]
+    - [[Anatomy of a collection repo]]
+    - [[Monitoring]]
+    - [[Useful Links]]
 
 ### By Subject
 
@@ -35,6 +43,22 @@
 ## Infrastructure
 
 ## [[Data Operations Manual]]
+- Explanation
+    - Key Concepts
+        - [[Pipeline Processes]]
+        - [[Pipeline Configuration]]
+        - [[Organisation and Provision]]
+        - [[Specification]]
+        - [[Data quality needs]]
+    - Operational Procedures
+        - Adding
+            - [[Adding a New Dataset]]
+            - [[Adding a New Endpoint]]
+        - Validating
+        - Maitaning
+        - Retiring
+- How-To Guides
+- Tutorials
 
 - [[Centralising The Config]]
 - [[Key Processes]]
