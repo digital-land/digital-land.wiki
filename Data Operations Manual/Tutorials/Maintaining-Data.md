@@ -16,8 +16,8 @@ E.g., Platform has an endpoint for article-4-direction-area dataset from Barnet.
 
 **Resolution:** 
 
-* Retire old endpoint using the [End Endpoint](https://github.com/digital-land/digital-land/wiki/Ending-An-Endpoint#ending-an-endpoint) process (ODP provisions only)  
-* Follow the [Add Endpoint](https://github.com/digital-land/digital-land/wiki/Adding-An-Endpoint#adding-endpoints-to-a-centralised-collection) process for the new endpoint.
+* Retire old endpoint using the [End Endpoint](../Retire-endpoints) process (ODP provisions only)  
+* Follow the [Add Endpoint](../Add-an-endpoint) process for the new endpoint.
 
 **Outcome:**  
 Configuration \-   
@@ -38,11 +38,11 @@ E.g., Platform has an endpoint for article-4-direction-area dataset from Barnet.
 
 **Resolution:** 
 
-* Retire old endpoint using the [End Endpoint](https://github.com/digital-land/digital-land/wiki/Ending-An-Endpoint#ending-an-endpoint) process (ODP provisions only)  
-* Follow the [Add Endpoint](https://github.com/digital-land/digital-land/wiki/Adding-An-Endpoint#adding-endpoints-to-a-centralised-collection) process.  
+* Retire old endpoint using the [End Endpoint](../Retire-endpoints) process (ODP provisions only)  
+* Follow the [Add Endpoint](../Add-an-endpoint) process.  
 * Cross-verify the references between resources.  
   * The entities generated from the old endpoint remain in lookup.csv.  
-  * Use the [retire entities](https://github.com/digital-land/digital-land/wiki/Removing-Entities) process to retire entities that no longer exist on the new endpoint
+  * Use the [retire entities](../Retire-entities) process to retire entities that no longer exist on the new endpoint
 
 **Outcome:**  
 Follow [**Instructions for working with removed/old entities**](#instruction-for-working-with-removed/old-entities) 
@@ -65,8 +65,8 @@ E.g., green-belt annual release
 
 **Resolution:** 
 
-* Retire old endpoint using the [End an Endpoint](https://github.com/digital-land/digital-land/wiki/Ending-An-Endpoint#ending-an-endpoint) process (ODP provision only)  
-* Follow the [Add Endpoint](https://github.com/digital-land/digital-land/wiki/Adding-An-Endpoint#adding-endpoints-to-a-centralised-collection) process.
+* Retire old endpoint using the [End an Endpoint](../Retire-endpoints) process (ODP provision only)  
+* Follow the [Add Endpoint](../Add-an-endpoint) process.
 
 No need to add lookups as the references remain the same.
 
@@ -90,7 +90,7 @@ When new records are identified on an endpoint, the system creates a new resourc
 **Resolution:** 
 
 * Check for unknown entity issues by downloading the [Config Manager Issue Report](https://config-manager-prototype.herokuapp.com/reporting/odp-summary/issue).  
-* Follow the [Assign Entities](http://assign-entities) process for the latest resource to add new entities.
+* Follow the [Assign Entities](../Assign-entities) process for the latest resource to add new entities.
 
 **Outcome:**   
 Configuration \-   
@@ -110,7 +110,7 @@ Consider Barnet’s endpoint contains records with reference values 1, 2, 3, 4, 
 * Check for mismatches in the [Entity Count Comparison](https://github.com/digital-land/jupyter-analysis/blob/main/service_report/Compare_entity_count.ipynb) notebook (The Jupyter Notebook downloads a CSV file that can be used to get the deleted entity numbers). A mismatch may arise if a resource has duplicate references or if an organisation has multiple endpoints for a dataset. Examine the case closely to confirm that the mismatch is due to deleted entities.  
 * Cross-verify the references between resources to identify entities which have been removed  
 * Check with the LPA to ensure that they have removed the entities that were identified.  
-* Follow the [Retire Entities](https://github.com/digital-land/digital-land/wiki/Removing-Entities) process for entities that have been removed. 
+* Follow the [Retire Entities](../Retire-entities) process for entities that have been removed. 
 
 \!\!\! Note: the retire entities process should be followed here even if all entities have been deleted from the existing endpoint, as utilising old-entity.csv provides better control.
 
