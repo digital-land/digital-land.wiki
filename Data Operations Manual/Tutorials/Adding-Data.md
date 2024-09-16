@@ -1,12 +1,12 @@
 This section covers situations when we add new data onto the platform.
 
-#### New endpoint for a *single*, new ODP provision {#new-endpoint-for-a-single,-new-odp-provision}
+## New endpoint for a *single*, new ODP provision {#new-endpoint-for-a-single,-new-odp-provision}
 
 **Scenario**: Supplier has published an endpoint for a dataset for the first time.  
 E.g., Barnet has published their article-4-direction-area dataset.
 
-**Resolution**: Follow the [Validate Endpoint](https://github.com/digital-land/digital-land/wiki/Validating-An-Endpoint) process.  
-Follow the [Add Endpoint](https://github.com/digital-land/digital-land/wiki/Adding-An-Endpoint#adding-endpoints-to-a-centralised-collection) process.
+**Resolution**: Follow the [Validate Endpoint](../Validate-an-endpoint) process.  
+Follow the [Add Endpoint](../add-an-endpoint) process.
 
 **Outcome**:  
 Configuration \-  
@@ -15,15 +15,15 @@ New entries in pipeline files based on requirement.
 Platform \-  
 Entities associated with the endpoint appear on the site.
 
-#### New endpoint for *multiple*, new ODP provisions {#new-endpoint-for-multiple,-new-odp-provisions}
+## New endpoint for *multiple*, new ODP provisions {#new-endpoint-for-multiple,-new-odp-provisions}
 
 **Scenario:** Supplier has published an endpoint for multiple datasets for the first time.  
 E.g., Barnet has published their tree-preservation-order and tree datasets in one endpoint.
 
 **Resolution:** 
 
-* Follow the [Validate Endpoint](https://github.com/digital-land/digital-land/wiki/Validating-An-Endpoint) process.  
-* Follow the [Add Endpoint](https://github.com/digital-land/digital-land/wiki/Adding-An-Endpoint#adding-endpoints-to-a-centralised-collection) process.  
+* Follow the [Validate Endpoint](../Validate-an-endpoint) process.  
+* Follow the [Add Endpoint](../add-an-endpoint) process.  
 * Carefully follow the *Handling Combined Endpoints* section in the Add Endpoint  process, which covers configuring multiple endpoints on the same link.
 
 **Outcome:**  
@@ -33,9 +33,9 @@ New entries in pipeline files based on requirement.
 Platform \-  
 	Entities associated with the endpoint appear on the site.
 
-#### New endpoint with geographical duplicates {#new-endpoint-with-geographical-duplicates}
+## New endpoint with geographical duplicates {#new-endpoint-with-geographical-duplicates}
 
-**Scenario:** A provider has shared a new endpoint to be added to the platform. During the [endpoint validation step](https://github.com/digital-land/digital-land/wiki/Validating-An-Endpoint), geographical duplicates with existing data on the platform are identified.
+**Scenario:** A provider has shared a new endpoint to be added to the platform. During the [endpoint validation step](../Validate-an-endpoint), geographical duplicates with existing data on the platform are identified.
 
 E.g., North Somerset LPA share an endpoint for conservation-area data for us to add to the site. The endpoint checker flags that there are geographical duplicates in this dataset with conservation-area entities from Historic England that are already on the platform.
 
@@ -43,7 +43,7 @@ Note: this is most likely at the moment to happen for the conservation-area data
 
 **Resolution:** 
 
-* Follow the [Add Endpoint](https://github.com/digital-land/digital-land/wiki/Adding-An-Endpoint#adding-endpoints-to-a-centralised-collection) process as normal up to step 5  
+* Follow the [Add Endpoint](../add-an-endpoint) process as normal up to step 5  
 * After step 5, once the new entries for the lookup.csv have been generated, use the outputs from the “**Duplicates with different entity numbers”** section of the endpoint checker to replace the newly generated entity numbers for any duplicates, with the entity numbers of the existing entity that they match.
 
 **Outcome:**
