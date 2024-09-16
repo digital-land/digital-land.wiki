@@ -19,7 +19,7 @@
 
 ### How-to Guides
 
-- install python 3.8 on linux
+- [Install python 3.8 on linux](How‐To-Guides-‐-Set-Up-python-3.8-On-Linux)
 
 ## Architecture
 
@@ -53,12 +53,7 @@
     - [[Specification]]
     - [[Data quality needs]]
   - [[Operational Procedures]]
-    - Adding
-      - [[Adding a New Dataset]]
-      - [[Adding a New Endpoint]]
-    - Validating
-    - Maintaining
-    - Retiring
+    
   - [[Reference]]
 - How-To Guides 
   - [[Key-Processes]]
