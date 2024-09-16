@@ -52,8 +52,7 @@
     - [[Organisation and Provision]]
     - [[Specification]]
     - [[Data quality needs]]
-  - Operational Procedures
-    - [Operational Procedures]
+  - [[Operational Procedures]]
     - Adding
       - [[Adding a New Dataset]]
       - [[Adding a New Endpoint]]
@@ -62,7 +61,7 @@
     - Retiring
   - [[Reference]]
 - How-To Guides 
-  - [Key-Processes]
+  - [[Key-Processes]]
   - Adding
     - [[Add a new dataset and collection]]
     - [[Add an endpoint]]
