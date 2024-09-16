@@ -1,4 +1,4 @@
-### Pipeline configuration {#pipeline-configuration}
+## Pipeline configuration 
 
 These files control how data is transformed from the resource collected from the endpoint into the fact and entity model described above. Each collection has its own set of configuration files organised into two folders: `collection` and `pipeline`. 
 
@@ -18,7 +18,7 @@ Note: when configuration changes are applied to a value in a resource they are u
 
 Each section header here links to the spec for the dataset, and the section gives some information on the key fields used for configuration.
 
-#### collection/endpoint {#collection/endpoint}
+## collection/endpoint 
 
 Endpoints identify the URLs which are used to collect data from. 
 
@@ -38,7 +38,7 @@ Key fields:
 
 `https://github.com/digital-land/digital-land-python/tree/main/digital_land/plugins`
 
-#### collection/source {#collection/source}
+## collection/source 
 
 Copied from [old ops manual](https://docs.google.com/document/d/1Xm1frOBY-J4mLfigXuFdeq976cQGghhnt0gbmZleAyc/edit#heading=h.n31ol92ltrsr): Sources identify where we get the data from, including providing a documentation-url to the publishers website which can provide additional information on data downloaded from the source. Sources are separate to endpoints but each endpoint should be associated with a source. \-
 
@@ -52,7 +52,7 @@ Key fields:
 * `pipelines` \- the pipelines used to process the source, multiple should be separated by a semi-colon  
 * `source` \- the hash for the source
 
-#### collection/old-resource {#collection/old-resource}
+## collection/old-resource 
 
 This table is used to identify resources which should no longer be processed. When a resource is added here all of the facts it generated will be deleted (though the resource itself will be retained).
 
@@ -72,7 +72,7 @@ Key fields:
 * `column` \- the column header in the resource being mapped  
 * `field` \- the field name in our specification the column header should be mapped to
 
-#### pipeline/combine {#pipeline/combine}
+## pipeline/combine 
 
 Used to combine values across multiple rows. The grouping is based on the reference field so this only works when there are multiple rows per reference (note this happens after concat so concat can be used to create a reference from multiple fields and control the grouping to some extent)
 
@@ -87,7 +87,7 @@ Key fields:
 
 *Uncertain about how different field types are combined, need more detail*.
 
-#### pipeline/concat {#pipeline/concat}
+## pipeline/concat 
 
 Used to combine values across multiple fields into a single one.
 
@@ -101,11 +101,11 @@ Key fields:
 * `fields` \- a list of the fields in the resource (or our schema?) to concatenate, separated by a semicolon  
 * `separator` \- an optional separator to use between the concatenated values
 
-#### pipeline/convert {#pipeline/convert}
+## pipeline/convert 
 
 *Unsure\!*
 
-#### pipeline/default-value {#pipeline/default-value}
+## pipeline/default-value 
 
 Used to set a default value for all values in a field
 
@@ -118,11 +118,11 @@ Key fields:
 * `field` \- the field to use the default value in  
 * `value` \- the value to enter as default in the field
 
-#### pipeline/default {#pipeline/default}
+## pipeline/default 
 
 *I think to set a default value using another field in the resource, but uncertain how this is different to column. Need more info.*
 
-#### pipeline/filter {#pipeline/filter}
+## pipeline/filter 
 
 Used to filter a resource so that only a subset of the records are processed, based on whether the values in one of the resources fields are in a user-defined list.
 
@@ -135,7 +135,7 @@ Key fields:
 * `field` \- the field to search for the pattern  
 * `pattern` \- the pattern to search for in the field (can just be a string, *does this accept regex like in patch?*)
 
-#### pipeline/lookup {#pipeline/lookup}
+## pipeline/lookup 
 
 Used to map the relationships between the reference that a data provider uses to describe a thing, to the entity number that we have assigned to that thing. It is important to appreciate that there can be a 1:1 or a many:1 relationship here because we may collect data from multiple providers who publish information about the same thing (e.g. both LPAs and Historic England publish conservation area data, so we may map a reference from each to the same entity).
 
@@ -149,7 +149,7 @@ Key fields:
 * `reference` \- the identifier used by the provider to refer to this entity  
 * `entity` \- the reference we have generated to refer to this entity
 
-#### pipeline/old-entity {#pipeline/old-entity}
+## pipeline/old-entity 
 
 Used to redirect and remove entities.
 
@@ -163,7 +163,7 @@ Key fields:
 * status \- 301 (redirect) / 410 (remove)  
 * entity\- target entity number
 
-#### pipeline/patch {#pipeline/patch}
+## pipeline/patch 
 
 Used to replace values that match a particular string or string pattern with another value.
 
@@ -175,7 +175,7 @@ See: [https://github.com/digital-land/config/blob/main/pipeline/listed-building/
 * `pattern` \- the pattern to search for in the field (*should this be a regex pattern?*)   
 * `value` \- the value to use as a replacement for incoming values that match the pattern
 
-#### pipeline/skip {#pipeline/skip}
+## pipeline/skip 
 
 Sometimes, the raw data contains extraneous lines that can cause issues during processing. To address this, the `skip.csv` file is used to skip specific lines from the raw data.
 
@@ -185,6 +185,6 @@ See: [https://github.com/digital-land/config/blob/main/pipeline/developer-contri
 
 * pattern \- the pattern to search for in the raw endpoint file
 
-#### pipeline/transform {#pipeline/transform}
+## pipeline/transform 
 
 *Unsure\!*
