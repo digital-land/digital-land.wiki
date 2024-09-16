@@ -53,7 +53,7 @@
     - [[Specification]]
     - [[Data quality needs]]
   - Operational Procedures
-    [Operational Procedures]
+    - [Operational Procedures]
     - Adding
       - [[Adding a New Dataset]]
       - [[Adding a New Endpoint]]
@@ -61,8 +61,8 @@
     - Maintaining
     - Retiring
   - [[Reference]]
-- How-To Guides
-  -[Key-Processes]
+- How-To Guides 
+  - [Key-Processes]
   - Adding
     - [[Add a new dataset and collection]]
     - [[Add an endpoint]]
@@ -81,9 +81,6 @@
   - [[Adding Data]]
   - [[Maintaining Data]]
   - [[Monitoring Data Quality]]
-
-
-
 
 ## Run Book
 
