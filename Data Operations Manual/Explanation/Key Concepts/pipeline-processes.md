@@ -1,4 +1,4 @@
-### Pipeline process / data model {#pipeline-process-/-data-model}
+## Pipeline process / data model 
 
 See the [about section of the planning.data website](https://www.planning.data.gov.uk/about/)  to learn more about the website and programme objectives:
 
@@ -21,11 +21,11 @@ Each dataset is organised into separate **collections**, which are groups of dat
 
 The data management team is responsible for adding data to the platform, and maintaining it once it’s there, see [here for the list of team responsibilities](https://docs.google.com/document/d/1PoAUktKj80qOTvI4BB3qZkZdwpiGEq_woEfrIdwg2Ac/edit#heading=h.aoi2nezcsd1h) in the Planning Data Service Handbook.
 
-#### Resources {#resources}
+## Resources 
 
 Once an endpoint is added to our data processing pipeline it will be checked each night for the latest data. When an endpoint is added for the first time we take a copy of the data; this unique copy is referred to as a **resource**. If the pipeline detects any changes in the data, no matter how small, we save a new version of the entire dataset, creating a new resource. Each separate resource gets given a unique reference which we can use to identify it.
 
-#### Facts {#facts}
+## Facts 
 
 The data from each resource is saved as a series of facts. If we imagine a resource as a table of data, then each combination of entry (row) and field (column) generates a separate **fact**: a record of the value for that entry and field. For example, if a table has a field called “reference”, and the value of that field for the first entry is “Ar4.28”, we record the name of the field and the value of it along with a unique reference for this fact. You can see how this appears in our system [here](https://datasette.planning.data.gov.uk/article-4-direction-area?sql=select+fr.resource%2C+f.fact%2C+f.entity%2C+f.field%2C+f.value%0D%0Afrom+fact_resource+fr%0D%0Ainner+join+fact+f+on+fr.fact+%3D+f.fact%0D%0Awhere+%0D%0A+++resource+%3D+%22684deb1f613f6e74e31858176704c33c4437996c60210975c27be5f0c82b4057%22%0D%0A+++and+field+%3D+%22reference%22%0D%0A+++and+value+%3D+%22Ar4.28%22%0D%0A%0D%0A).
 
@@ -39,7 +39,7 @@ A fact has the following attributes:
 * `end-date` \- optional, date at which fact ceases to apply  
 * `entry-date` \- optional, date at which fact was first collected
 
-#### Entities {#entities}
+## Entities 
 
 An Entity is the basic unit of data within the platform. It can take on one of many types [defined by `digital-land/specification/typology.csv`](https://github.com/digital-land/specification/blob/40c777610a8e292145635ff875203145ee5f1e49/specification/typology.csv). An entity has the following attributes:
 
