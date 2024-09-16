@@ -1,16 +1,17 @@
 There are a set of key processes that enable us to operate the platform. Hopefully we'll migrate these to an application when we get the chance!
 
 The set of processes are as follows:
-• [Adding A Dataset/Collection](Add-a-new-dataset-and-collection)
 
-• [Validating An Endpoint](Validating-an-endpoint)
+• [Adding A Dataset/Collection](../Add-a-new-dataset-and-collection)
 
-• [Adding An Endpoint](Add-an-endpoint)
+• [Validate An Endpoint](../Validate-an-endpoint)
 
-• [Ending An Endpoint](Retire-endpoints)
+• [Adding An Endpoint](../Add-an-endpoint)
 
-• [Retiring A Resource](Retire-resources)
+• [Ending An Endpoint](../Retire-endpoints)
 
-• [Assigning Entities](Assign-entities)
+• [Retiring A Resource](../Retire-resources)
 
-• [Publish A Jupyter Notebook](Publish-A-Jupyter-Notebook)
+• [Assigning Entities](../Assign-entities)
+
+• [Publish A Jupyter Notebook](../Publish-A-Jupyter-Notebook)
