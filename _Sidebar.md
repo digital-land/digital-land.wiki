@@ -72,6 +72,7 @@
     - [[Retire resources]]
   - Validating
     - [[Validate an endpoint]]
+  - [Publish A Jupyter Notebook](https://github.com/digital-land/digital-land/wiki/Publish-A-Jupyter-Notebook)
 - Tutorials
 
   - [[Adding Data]]
@@ -89,7 +90,7 @@
   - [[Assigning Entities]]
   - [[Merging Entities]]
   - [[Removing Entities]]
-  - [Publish A Jupyter Notebook](https://github.com/digital-land/digital-land/wiki/Publish-A-Jupyter-Notebook)
+  
 - [[Key Concepts]]
 - [[Reference]]
 
