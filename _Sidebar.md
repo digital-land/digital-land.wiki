@@ -59,6 +59,7 @@
     - Validating
     - Maintaining
     - Retiring
+  - [[Reference]]
 - How-To Guides
   - Adding
     - [[Add a new dataset and collection]]
@@ -79,20 +80,8 @@
   - [[Maintaining Data]]
   - [[Monitoring Data Quality]]
 
-- [[Centralising The Config]]
-- [[Key Processes]]
-  - [[Validating an Endpoint]]
-  - [[Adding An Endpoint]]
-  - [[Creating A Collection]]
-  - [[Adding A Dataset]]
-  - [[Ending An Endpoint]]
-  - [[Retiring A Resource]]
-  - [[Assigning Entities]]
-  - [[Merging Entities]]
-  - [[Removing Entities]]
-  
-- [[Key Concepts]]
-- [[Reference]]
+
+
 
 ## Run Book
 
