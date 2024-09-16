@@ -45,7 +45,7 @@ E.g., Platform has an endpoint for article-4-direction-area dataset from Barnet.
   * Use the [retire entities](../Retire-entities) process to retire entities that no longer exist on the new endpoint
 
 **Outcome:**  
-Follow [**Instructions for working with removed/old entities**](#instruction-for-working-with-removed/old-entities) 
+Follow [**Instructions for working with removed/old entities**](#instruction-for-working-with-removedold-entities) 
 
 Configuration \-   
 New entries in endpoint.csv, source.csv, and lookup.csv  
@@ -120,7 +120,7 @@ New entries in old-entity.csv
 Platform \-   
 Removed/old entities disappear from the site.
 
-# Instruction for working with removed/old entities {#instruction-for-working-with-removed/old-entities}
+# Instruction for working with removed/old entities
 
 **Note:** We may want to keep old entities on our platform as historical data. There are two reasons an entity might be removed:
 
