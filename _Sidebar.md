@@ -63,7 +63,6 @@
   - Adding
     - [[Add a new dataset and collection]]
     - [[Add an endpoint]]
-    - [[Validate an endpoint]]
   - Maintaining
     - [[Assign entities]]
     - [[Merge entities]]

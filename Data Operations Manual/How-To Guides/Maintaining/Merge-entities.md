@@ -29,3 +29,10 @@ old-entity,status,entity
 ```
 
 Once verified, the updated old-entity.csv file should then be pushed and merged.
+
+### Conservation areas
+When working with `conservation-area datasets`, special attention needs to be paid to the entities. When there are duplicate entities, these will need to be merged. When validating the endpoint, the endpoint_checker will check for duplicate entities. Should it flag that there are duplicated entities with different entity numbers, we need to merge these entities:
+In the corresponding old-entity.csv file, add the old entity number (e.g. 44000689) and the new one (e.g.: 44010134) to the file with a status
+```
+44000689,301,44010134,,,,
+```
