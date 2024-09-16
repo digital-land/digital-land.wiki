@@ -68,7 +68,7 @@ additional_concats = [{
    Make sure there are no internal errors showing up. If they do, these need to be fixed before continuing. The fix depends on the error warning. It could be a simple one that can be fixed with some mapping.  
      
 4. **Check for duplicates at ‘Duplicates with different entity numbers’**  
-   If there are duplicates printed out, and the duplicates have different entity numbers, then you will need to merge these duplicates after adding the endpoint. Follow the instructions in [Merging Entities](../Maintaining/Merge-entities.md) for this.
+   If there are duplicates printed out, and the duplicates have different entity numbers, then you will need to merge these duplicates after adding the endpoint. Follow the instructions in [Merging Entities](Merge-entities) for this.
 
 5. **Check for unique counts in ‘Duplicate Values in Reference Columns’**  
    In the printed out table, the amount of *nunique* must be the same as *count* and *size*. This tells us that all the data is unique. If they are not unique, we need to get back to the LPA and require them to update their endpoint to only have unique references.  
@@ -79,4 +79,4 @@ additional_concats = [{
 * The final dataset will be shown  
 * The amount of unique rows will be equal to the number of rows in the dataset  
     
-  If everything worked correctly, we will have successfully validated the data and can now move on to adding the data. This is done by adding to the endpoint, source, and lookup files. More on that in the [Adding an Endpoint](../Adding/Add-an-endpoint.md) step.
+  If everything worked correctly, we will have successfully validated the data and can now move on to adding the data. This is done by adding to the endpoint, source, and lookup files. More on that in the [Adding an Endpoint](Add-an-endpoint) step.
