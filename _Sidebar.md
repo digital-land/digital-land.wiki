@@ -62,6 +62,7 @@
     - Retiring
   - [[Reference]]
 - How-To Guides
+  -[Key-Processes]
   - Adding
     - [[Add a new dataset and collection]]
     - [[Add an endpoint]]

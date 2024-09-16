@@ -1,19 +1,16 @@
 There are a set of key processes that enable us to operate the platform. Hopefully we'll migrate these to an application when we get the chance!
 
 The set of processes are as follows:
+• [Adding A Dataset/Collection](Add-a-new-dataset-and-collection)
 
-• [[Validating An Endpoint]]
+• [Validating An Endpoint](Validating-an-endpoint)
 
-• [[Adding An Endpoint]]
+• [Adding An Endpoint](Add-an-endpoint)
 
-• [[Creating A Collection]]
+• [Ending An Endpoint](Retire-endpoints)
 
-• [[Adding A Dataset]]
+• [Retiring A Resource](Retire-resources)
 
-• [[Ending An Endpoint]]
+• [Assigning Entities](Assign-entities)
 
-• [[Retiring A Resource]]
-
-• [[Assigning Entities]]
-
-• [Publish A Jupyter Notebook](https://github.com/digital-land/digital-land/wiki/Publish-A-Jupyter-Notebook)
+• [Publish A Jupyter Notebook](Publish-A-Jupyter-Notebook)
