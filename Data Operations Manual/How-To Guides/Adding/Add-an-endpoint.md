@@ -9,7 +9,7 @@ _Should add in sub-pages for the following:_
 **Prerequisites:**
 
 - Cloned  the [config repo](https://github.com/digital-land/config) by running `git clone [gitURL]` and updated it with `make init` in your virtual environment  
-- Validated the data. If you haven’t done this yet, follow the steps in ‘[Validating an Endpoint](../Validate-an-endpoint)’ before continuing. 
+- Validated the data. If you haven’t done this yet, follow the steps in ‘[Validating an Endpoint](Validate-an-endpoint)’ before continuing. 
 
 > The endpoint_checker will provide you with the necessary information to this section and the end of the page underneath ‘_scripting_’.
 
@@ -19,7 +19,7 @@ _Should add in sub-pages for the following:_
 2. **Populate import.csv**
 
 	Populate the import.csv with the instructions provided by the endpoint\_checker.  
-	For example, the import provided by validating the example in ‘[Validating an Endpoint](../Validate-an-endpoint)’ will be (the actual variables will vary based on the dataset added):  
+	For example, the import provided by validating the example in ‘[Validating an Endpoint](Validate-an-endpoint)’ will be (the actual variables will vary based on the dataset added):  
 	
 
 ```
