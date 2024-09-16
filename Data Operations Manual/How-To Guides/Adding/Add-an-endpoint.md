@@ -1,5 +1,3 @@
-# Adding an endpoint
-
 Several scenarios can occur when adding an endpoint. The following process is when adding a new provision. For different scenarios, ‘[02 Operational Procedure](#updated-endpoint-for-existing-provision)’ but in the case that none of them apply, make note of it and add to the list.
 
 _Should add in sub-pages for the following:_
