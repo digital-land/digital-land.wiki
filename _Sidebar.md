@@ -62,6 +62,7 @@
     - Maintaining
       - [Assigning Entities](Operational-Procedures-Assigning-Entities)
       - [Merging Entities](Operational-Procesdures-Merge-Entities)
+      - [Instructions For Working With Removed Entities](Instructions-Working-With-Removed-Old-Entities)
 
 
     
