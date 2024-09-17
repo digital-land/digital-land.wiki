@@ -58,6 +58,7 @@
       - [Retiring Endpoints](Operational-Procedures-Retiring-Endpoints)
     - Validating
     - Maintaining
+      - [Assigning Entities](Operational-Procedures-Assigning-Entities)
 
 
     
