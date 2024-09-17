@@ -53,6 +53,13 @@
     - [[Specification]]
     - [[Data quality needs]]
   - [[Operational Procedures]]
+    - Adding
+    - Retiring
+      - [Retiring Endpoints](Operational-Procedures-Retiring-Endpoints)
+    - Validating
+    - Maintaining
+
+
     
   - [[Reference]]
 - How-To Guides 
