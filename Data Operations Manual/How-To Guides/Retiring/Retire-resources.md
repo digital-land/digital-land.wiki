@@ -1,6 +1,4 @@
 
-It won’t be necessary to do this step often, however, sometimes a resource should not continue to be processed and included in the platform. This can be for multiple reasons, and in most cases will occur when it has been found that the resource contains significant errors.
-
 1. **Retrieve the resource hash**
 
    In order to retire a resource, we will need the resource hash. This can be found in a variety of ways on [datasette](https://datasette.planning.data.gov.uk/digital-land), some of the will be listed below:
