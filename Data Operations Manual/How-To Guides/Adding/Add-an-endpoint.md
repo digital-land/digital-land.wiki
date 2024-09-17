@@ -1,11 +1,5 @@
 Several scenarios can occur when adding an endpoint. The following process is when adding a new provision. For different scenarios, ‘[02 Operational Procedure](Operational-Procedures)’ but in the case that none of them apply, make note of it and add to the list.
 
-_Should add in sub-pages for the following:_
-
-- _Constructing arcgis endpoint query URLs_
-- _Using plugin parameter_
-- _Combined endpoints (written already below)_
-
 **Prerequisites:**
 
 - Cloned  the [config repo](https://github.com/digital-land/config) by running `git clone [gitURL]` and updated it with `make init` in your virtual environment  
