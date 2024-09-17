@@ -71,7 +71,7 @@
     - [[Validate an endpoint]]
   - [Publish A Jupyter Notebook](https://github.com/digital-land/digital-land/wiki/Publish-A-Jupyter-Notebook)
 - Tutorials
-
+  - [[Working With LPA GIS Systems]]
   - [[Adding Data]]
   - [[Maintaining Data]]
   - [[Monitoring Data Quality]]
