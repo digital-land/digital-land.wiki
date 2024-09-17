@@ -2,4 +2,4 @@ When an endpoint consistently fails, or LPAs give us a different endpoint (as op
 
 When we retire an endpoint, we also need to retire the source(s) associated with it as sources are dependent on endpoints.
 
-A how-to on retiring endpoints can be found [here](Retiring-endpoints)
+A how-to on retiring endpoints can be found [here](Retire-endpoints)
