@@ -46,6 +46,7 @@
 ## [[Data Operations Manual]]
 
 - Explanation
+
   - Key Concepts
     - [[Pipeline Processes]]
     - [[Pipeline Configuration]]
@@ -54,6 +55,7 @@
     - [[Data quality needs]]
   - [[Operational Procedures]]
     - Adding
+      - [Adding Endpoints](Operational-Procedures-Adding-Data)
     - Retiring
       - [Retiring Endpoints](Operational-Procedures-Retiring-Endpoints)
       - [Retiring Resources](Operational-Procedures-Retiring-Resources)
@@ -63,11 +65,9 @@
       - [Assigning Entities](Operational-Procedures-Assigning-Entities)
       - [Merging Entities](Operational-Procesdures-Merge-Entities)
       - [Instructions For Working With Removed Entities](Instructions-Working-With-Removed-Old-Entities)
-
-
-    
   - [[Reference]]
-- How-To Guides 
+
+- How-To Guides
   - [[Key-Processes]]
   - Adding
     - [[Add a new dataset and collection]]
