@@ -43,7 +43,7 @@
 
 ## Infrastructure
 
-## [[Data Operations Manual]]
+## Data Operations Manual
 
 - Explanation
 
