@@ -68,6 +68,8 @@
   - [[Reference]]
 
 - [How-To Guides](How-to-guides)
+  - Validating
+    - [[Validate an endpoint]]
   - Adding
     - [[Add a new dataset and collection]]
     - [[Add an endpoint]]
@@ -79,8 +81,6 @@
     - [[Retire endpoints]]
     - [[Retire entities]]
     - [[Retire resources]]
-  - Validating
-    - [[Validate an endpoint]]
   - [Publish A Jupyter Notebook](https://github.com/digital-land/digital-land/wiki/Publish-A-Jupyter-Notebook)
 - Tutorials
   - [[Working With LPA GIS Systems]]
