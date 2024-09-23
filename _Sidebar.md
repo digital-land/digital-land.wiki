@@ -53,22 +53,12 @@
     - [[Organisation and Provision]]
     - [[Specification]]
     - [[Data quality needs]]
-  - [[Operational Procedures]]
-    - Adding
-      - [Adding Endpoints](Operational-Procedures-Adding-Data)
-    - Retiring
-      - [Retiring Endpoints](Operational-Procedures-Retiring-Endpoints)
-      - [Retiring Resources](Operational-Procedures-Retiring-Resources)
-    - Validating
-      - [Validating Endpoints](Operational-Procedures-Validating-Endpoints)
-    - Maintaining
-      - [Assigning Entities](Operational-Procedures-Assigning-Entities)
-      - [Merging Entities](Operational-Procesdures-Merge-Entities)
-      - [Instructions For Working With Removed Entities](Instructions-Working-With-Removed-Old-Entities)
-  - [[Reference]]
 
-- How-To Guides
-  - [[Key-Processes]]
+  - [[Operational Procedures]]
+
+- [How-To Guides](How-to-guides)
+  - Validating
+    - [[Validate an endpoint]]
   - Adding
     - [[Add a new dataset and collection]]
     - [[Add an endpoint]]
@@ -80,8 +70,6 @@
     - [[Retire endpoints]]
     - [[Retire entities]]
     - [[Retire resources]]
-  - Validating
-    - [[Validate an endpoint]]
   - [Publish A Jupyter Notebook](https://github.com/digital-land/digital-land/wiki/Publish-A-Jupyter-Notebook)
 - Tutorials
   - [[Working With LPA GIS Systems]]

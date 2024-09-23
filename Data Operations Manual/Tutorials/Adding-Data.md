@@ -1,6 +1,6 @@
 This section covers situations when we add new data onto the platform.
 
-## New endpoint for a *single*, new ODP provision {#new-endpoint-for-a-single,-new-odp-provision}
+## New endpoint for a *single*, new ODP provision
 
 **Scenario**: Supplier has published an endpoint for a dataset for the first time.  
 E.g., Barnet has published their article-4-direction-area dataset.
@@ -15,7 +15,7 @@ New entries in pipeline files based on requirement.
 Platform \-  
 Entities associated with the endpoint appear on the site.
 
-## New endpoint for *multiple*, new ODP provisions {#new-endpoint-for-multiple,-new-odp-provisions}
+## New endpoint for *multiple*, new ODP provisions
 
 **Scenario:** Supplier has published an endpoint for multiple datasets for the first time.  
 E.g., Barnet has published their tree-preservation-order and tree datasets in one endpoint.
@@ -33,7 +33,7 @@ New entries in pipeline files based on requirement.
 Platform \-  
 	Entities associated with the endpoint appear on the site.
 
-## New endpoint with geographical duplicates {#new-endpoint-with-geographical-duplicates}
+## New endpoint with geographical duplicates
 
 **Scenario:** A provider has shared a new endpoint to be added to the platform. During the [endpoint validation step](../Validate-an-endpoint), geographical duplicates with existing data on the platform are identified.
 
