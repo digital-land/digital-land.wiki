@@ -7,9 +7,9 @@ It’s important to note that there are two different types of endpoints that we
 
 Because of this difference, endpoints for National datasets which use static endpoints are kept live even when a new one is released, while endpoints for ODP datasets are generally retired if the provider shares a new endpoint.
 
-# New endpoint for existing provision {#new-endpoint-for-existing-provision}
+## New endpoint for existing provision
 
-## Entities added {#entities-added}
+### Entities added
 
 **Scenario:** Supplier has published a new endpoint for a dataset for the second time. The new endpoint has new entities.  
 E.g., Platform has an endpoint for article-4-direction-area dataset from Barnet. Later, Barnet provides a new endpoint for the same dataset. The updated endpoint includes additional/new entities while retaining the reference for existing entities.
@@ -31,7 +31,7 @@ Endpoint updated for dataset
 Added/new entities appear on the site.  
 Facts from the new resource get linked to the existing entities
 
-## Entities removed {#entities-removed}
+### Entities removed
 
 **Scenario:** Supplier has published a new endpoint for a dataset for the second time. The new endpoint has some missing entities.  
 E.g., Platform has an endpoint for article-4-direction-area dataset from Barnet. Later, Barnet provides a new endpoint for the same dataset. The updated endpoint retains references for some entities, but a few are missing.
@@ -57,7 +57,7 @@ Endpoint updated for dataset
 Removed/old entities disappear from the site.  
 Facts from the new resource get linked to the existing entities
 
-## Data updated {#data-updated}
+### Data updated
 
 **Scenario:** A new national dataset endpoint is published when the platform currently includes an endpoint for this dataset. All of the references are the same as the previous endpoint but some of the other fields may contain updated data, e.g. newer boundaries in the geometry field.
 
@@ -77,9 +77,9 @@ Platform \-
 Endpoint updated for national dataset.  
 Facts from latest resource linked to existing entities.
 
-# Updated endpoint for existing provision {#updated-endpoint-for-existing-provision}
+## Updated endpoint for existing provision
 
-## Entities added {#entities-added-1}
+### Entities added
 
 **Scenario:** Supplier adds new records to an existing endpoint.  
 E.g., Barnet has updated their article-4-direction-area dataset with new records.  
@@ -99,7 +99,7 @@ Platform \-
 Added/new entities appear on the site.  
 “Unknown Entity” issue for the resource no longer exists.
 
-## Entities removed {#entities-removed-1}
+### Entities removed
 
 **Scenario:** Supplier removes records from an existing endpoint.  
 E.g., Barnet has updated their article-4-direction-area dataset by removing records.  
