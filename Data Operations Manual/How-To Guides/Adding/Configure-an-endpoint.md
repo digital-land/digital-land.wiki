@@ -56,9 +56,10 @@ Important fields:
 
 Used to combine values across multiple rows. The grouping is based on the reference field so this only works when there are multiple rows per reference (note this happens after concat so concat can be used to create a reference from multiple fields and control the grouping to some extent)
 
-E.g. in the `agricultural-land-classification` collection the `geometry` field of the Natural England is grouped by the reference, resulting in individual polygons being grouped into a multipolygon or geometry collection (is this definitely correct)?
-
-See: [https://github.com/digital-land/config/blob/main/pipeline/agricultural-land-classification/combine.csv\#L2](https://github.com/digital-land/config/blob/main/pipeline/agricultural-land-classification/combine.csv#L2) 
+> *Example*   
+> In the `agricultural-land-classification` collection the `geometry` field of the Natural England is grouped by the reference, resulting in individual polygons being grouped into a multipolygon or geometry collection.  
+> 
+> See: [https://github.com/digital-land/config/blob/main/pipeline/agricultural-land-classification/combine.csv\#L2](https://github.com/digital-land/config/blob/main/pipeline/agricultural-land-classification/combine.csv#L2) 
 
 Important fields:
 
@@ -71,9 +72,10 @@ Important fields:
 
 Used to combine values across multiple fields into a single one.
 
-E.g. Concatenate the values from `name` and `area_ref` fields to create a unique value for `reference` when there is no unique reference provided in the resource
-
-See: [https://github.com/digital-land/config/blob/main/pipeline/agricultural-land-classification/concat.csv\#L2](https://github.com/digital-land/config/blob/main/pipeline/agricultural-land-classification/concat.csv#L2)
+> *Example*  
+> Concatenate the values from `name` and `area_ref` fields to create a unique value for `reference` when there is no unique reference provided in the resource  
+> 
+> See: [https://github.com/digital-land/config/blob/main/pipeline/agricultural-land-classification/concat.csv\#L2](https://github.com/digital-land/config/blob/main/pipeline/agricultural-land-classification/concat.csv#L2)
 
 Important fields:
 
@@ -89,9 +91,10 @@ Important fields:
 
 Used to set a default value for all values in a field
 
-E.g. set the value of `flood-risk-level` to 2 for all values from an endpoint in the `flood-risk-zone`, because the data is provided split into a different endpoint per flood risk level but each resource doesn’t record the level explicitly in a field. 
-
-See: [https://github.com/digital-land/config/blob/main/pipeline/flood-risk-zone/default-value.csv\#L3](https://github.com/digital-land/config/blob/main/pipeline/flood-risk-zone/default-value.csv#L3) 
+> *Example*  
+> Set the value of `flood-risk-level` to 2 for all values from an endpoint in the `flood-risk-zone`, because the data is provided split into a different endpoint per flood risk level but each resource doesn’t record the level explicitly in a field. 
+>
+> See: [https://github.com/digital-land/config/blob/main/pipeline/flood-risk-zone/default-value.csv\#L3](https://github.com/digital-land/config/blob/main/pipeline/flood-risk-zone/default-value.csv#L3) 
 
 Important fields:
 
@@ -106,9 +109,10 @@ Important fields:
 
 Used to filter a resource so that only a subset of the records are processed, based on whether the values in one of the resources fields are in a user-defined list.
 
-E.g. to only add records from a resource where the `tree-preservation-zone-type` field has a value of “Area” to the `tree-preservation-zone` dataset.
-
-See: [https://github.com/digital-land/config/blob/main/pipeline/tree-preservation-order/filter.csv\#L6](https://github.com/digital-land/config/blob/main/pipeline/tree-preservation-order/filter.csv#L6)
+> *Example*  
+> To only add records from a resource where the `tree-preservation-zone-type` field has a value of “Area” to the `tree-preservation-zone` dataset.
+>  
+>  See: [https://github.com/digital-land/config/blob/main/pipeline/tree-preservation-order/filter.csv\#L6](https://github.com/digital-land/config/blob/main/pipeline/tree-preservation-order/filter.csv#L6)
 
 Important fields:
 
@@ -139,17 +143,20 @@ To redirect an entity, use status 301 along with current entity number and the t
 
 Important fields:
 
-* old-entity \- current entity number  
-* status \- 301 (redirect) / 410 (remove)  
-* entity\- target entity number
+* `old-entity` \- current entity number  
+* `status` \- 301 (redirect) / 410 (remove)  
+* `entity`\- target entity number
 
 ## [pipeline/patch](https://github.com/digital-land/specification/blob/main/content/dataset/patch.md?plain=1)
 
 Used to replace values that match a particular string or string pattern with another value.
 
-E.g change any string in the `listed-building-grade` field of a resource in the `listed-building` collection that contains the numeric character “2” to be “II” instead, in order to match the specification.
+> *Example*  
+> Change any string in the `listed-building-grade` field of a resource in the `listed-building` collection that contains the numeric character “2” to be “II” instead, in order to match the specification.
+>  
+>  See: [https://github.com/digital-land/config/blob/main/pipeline/listed-building/patch.csv\#L10](https://github.com/digital-land/config/blob/main/pipeline/listed-building/patch.csv#L10)
 
-See: [https://github.com/digital-land/config/blob/main/pipeline/listed-building/patch.csv\#L10](https://github.com/digital-land/config/blob/main/pipeline/listed-building/patch.csv#L10)
+Important fields:
 
 * `field` \- the field to search for the pattern  
 * `pattern` \- the pattern to search for in the field (*should this be a regex pattern?*)   
@@ -159,11 +166,14 @@ See: [https://github.com/digital-land/config/blob/main/pipeline/listed-building/
 
 Sometimes, the raw data contains extraneous lines that can cause issues during processing. To address this, the `skip.csv` file is used to skip specific lines from the raw data.
 
-E.g Consider this endpoint url \- [Endpoint](https://www.worcestershire.gov.uk/sites/default/files/2023-12/2023-12-21_csv_file_1_developer-agreement_202312_education.csv), The file begins with some extra data that we need to skip. 
+> *Example*  
+> Consider this [endpoint url](https://www.worcestershire.gov.uk/sites/default/files/2023-12/2023-12-21_csv_file_1_developer-agreement_202312_education.csv), the file begins with some extra data that we need to skip. 
+>  
+> See: [https://github.com/digital-land/config/blob/main/pipeline/developer-contributions/skip.csv\#L7](https://github.com/digital-land/config/blob/main/pipeline/developer-contributions/skip.csv#L7)
 
-See: [https://github.com/digital-land/config/blob/main/pipeline/developer-contributions/skip.csv\#L7](https://github.com/digital-land/config/blob/main/pipeline/developer-contributions/skip.csv#L7)
+Important fields:
 
-* pattern \- the pattern to search for in the raw endpoint file
+* `pattern` - the pattern to search for in the raw endpoint file
 
 ## [pipeline/transform](https://github.com/digital-land/specification/blob/main/content/dataset/transform.md?plain=1)
 
