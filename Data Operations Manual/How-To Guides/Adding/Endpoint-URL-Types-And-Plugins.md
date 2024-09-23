@@ -28,17 +28,23 @@ Depending on the endpoint, it may be necessary to either **edit the URL** to ret
 
 ## Adding query parameters to ArcGIS server URLs
 This is often necessary when LPAs provide truncated URLs, which only point to a services directory of an ArcGIS web server, rather than the data itself. To get a URL we can process you may need to:
-1. Identify the correct layer. 
-If there isn’t a layer name already clear in the URL you may need to check which feature layers there are on the server by getting to the services directory. This is usually a URL which ends with MapServer or FeatureServer
-E.g.` https://mapping.canterbury.gov.uk/arcgis/rest/services/External/Planning_Constraints_New/MapServer or https://maps.birmingham.gov.uk/server/rest/services/planx/PlanX/FeatureServer `
-These pages should list the name of each layer and a number in brackets, e.g. “Article 4 Direction (3)”
 
-2. Add the layer number and query parameters to the URL.
+1. **Identify the correct layer**. If there isn’t a layer name already clear in the URL you may need to check which feature layers there are on the server by getting to the services directory. This is usually a URL which ends with MapServer or FeatureServer
+
+    E.g. `https://mapping.canterbury.gov.uk/arcgis/rest/services/External/Planning_Constraints_New/MapServer` or `https://maps.birmingham.gov.uk/server/rest/services/planx/PlanX/FeatureServer`
+
+    These pages should list the name of each layer and a number in brackets, e.g. “Article 4 Direction (3)”
+
+2. **Add the layer number and query parameters to the URL.**
 Append to the URL the number of the feature layer you need, plus minimal query parameters which will return all of the data available. 
-E.g URL + `/3/` (layer number) +` query?where=1%3D1&outfields=*&f=geojson` (query parameters)
-Like `https://mapping.canterbury.gov.uk/arcgis/rest/services/External/Planning_Constraints_New/MapServer/3/query?where=1%3D1&outfields=*&f=geojson `
-See the [ArcGIS docs](https://developers.arcgis.com/documentation/portal-and-data-services/data-services/feature-services/query-features/) for more info on queries, but in short after query? there are three parameters used to return all of the data, separated by &:
-- `where=1%3D1` - This is just ASCII url encoded version of “where=1=1” which makes use of the query SQL parameters to say return all data (where 1=1 is always ignored by SQL engines)
-- `outfields=*` - return all fields of the dataset
-- `f=geojson` - return in geojson format. Depending on the server configuration this can sometimes be tweaked if necessary to give a different file format
+
+    E.g `URL` + `/3/` (layer number) + `query?where=1%3D1&outfields=*&f=geojson` (query parameters)
+
+    Like `https://mapping.canterbury.gov.uk/arcgis/rest/services/External/Planning_Constraints_New/MapServer/3/query?where=1%3D1&outfields=*&f=geojson `
+
+    See the [ArcGIS docs](https://developers.arcgis.com/documentation/portal-and-data-services/data-services/feature-services/query-features/) for more info on queries, but in short after `query?` there are three parameters used to return all of the data, separated by &:
+
+    - `where=1%3D1` - This is just ASCII url encoded version of “where=1=1” which makes use of the query SQL parameters to say return all data (where 1=1 is always ignored by SQL engines)
+    - `outfields=*` - return all fields of the dataset
+    - `f=geojson` - return in geojson format. Depending on the server configuration this can sometimes be tweaked if necessary to give a different file format
  
