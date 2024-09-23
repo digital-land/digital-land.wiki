@@ -67,8 +67,7 @@
       - [Instructions For Working With Removed Entities](Instructions-Working-With-Removed-Old-Entities)
   - [[Reference]]
 
-- How-To Guides
-  - [[Key-Processes]]
+- [How-To Guides](How-to-guides)
   - Adding
     - [[Add a new dataset and collection]]
     - [[Add an endpoint]]
