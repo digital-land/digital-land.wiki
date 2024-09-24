@@ -8,32 +8,46 @@
 > The endpoint_checker will pre-populate some of the commands mentioned in the steps below, check the end of the notebook underneath ‘_scripting_’.
 
 
-1. **Import.csv creation**  
+1. **Create an import file**  
    If you don’t already have an import.csv file in the root of the config file, simply create one with the command `touch import.csv`
 
-1. **Populate import.csv**
-
-	Populate the import.csv with the instructions provided by the endpoint\_checker.  
-	For example, the import provided by validating the example in ‘[Validating an Endpoint](Validate-an-endpoint)’ will be (the actual variables will vary based on the dataset added):  
-	
-
-   ```
-   organisation,documentation-url,endpoint-url,start-date,pipelines,plugin,licence
-   local-authority-eng:SAW,https://www.sandwell.gov.uk/downloads/download/868/article-4-directions-planning-data,https://www.sandwell.gov.uk/downloads/file/2894/article-4-direction-dataset,,article-4-direction,,ogl3
-   ```
-
-   Note that sometimes, LPA could give an endpoint with multiple different datasets. Check '[Handling Combined Endpoints](#handling-combined-endpoints)' if this is the case.
-
-1. **Add any required configurations**  
-
-   Use the [how to configure an endpoint guide](Configure-an-endpoint) to see how each of the configuration files works.
-
-   The most common step here will be using `column.csv` to add in extra column mappings.
-
+1. **Add configurations**
 
    >[!TIP]  
-   >Check the [Endpoint-edge-cases](#Endpoint edge-cases) section below for guidance on how to handle configuration for some non-standard scenarios.
-   
+   >Check the [Endpoint-edge-cases](Add-an-endpoint#Endpoint edge-cases) section below for guidance on how to handle configuration for some non-standard scenarios, like a single endpoint being used for multiple provisions, or an endpoint for the `tree` dataset with polygon instead of point geometry.
+
+   1. **Populate the import file**
+
+      The following columns need to be included in `import.csv`:
+
+      * `endpoint-url` - the url that the collector needs to extract data from
+      * `documentation-url` - a url on the provider's website which contains information about the data
+      * `start-date` - the date that the collector should start from (this can be in the past)
+      * `plugins` - if a plugin is required to extract that data then it can be noted here otherwise leave blank
+      * `pipelines` - the pipelines that need to be ran on resources collected from this endpoint. These are equivalent to the datasets and where more than one is necessary they should be separated by `;`
+      * `organisation` - the organisation which the endpoint belongs to. The name should be in [this list](https://datasette.planning.data.gov.uk/digital-land/organisation)
+      * `licence` - the type of licence the data is published with. This can usually be found at the dataset's documentation url.
+
+      The endpoint checker should output text you can copy into `import.csv` with the required headers and values, or alternatively copy the headers below:
+
+      ```
+      organisation,endpoint-url,documentation-url,start-date,pipelines,plugin,licence
+      ```
+
+      Using the same example from [validating an endpoint](Validate-an-endpoint), the `import.csv` should look like this:  
+         
+      ```
+      organisation,documentation-url,endpoint-url,start-date,pipelines,plugin,licence
+      local-authority-eng:SAW,https://www.sandwell.gov.uk/downloads/download/868/article-4-directions-planning-data,https://www.sandwell.gov.uk/downloads/file/2894/article-4-direction-dataset,,article-4-direction,,ogl3
+      ```
+
+
+   1. **Make changes to pipeline configuration files**  
+
+      Use the [how to configure an endpoint guide](Configure-an-endpoint) to see how each of the configuration files works.
+
+      The most common step here will be using `column.csv` to add in extra column mappings.
+
 
 1. **Run add_endpoint_and_lookups script**  
    Run the following command inside the config repository within the virtual environmen:
