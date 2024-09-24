@@ -24,7 +24,7 @@ E.g., Barnet has published their tree-preservation-order and tree datasets in on
 
 * Follow the [Validate Endpoint](../Validate-an-endpoint) process.  
 * Follow the [Add Endpoint](../add-an-endpoint) process.  
-* Carefully follow the *Handling Combined Endpoints* section in the Add Endpoint  process, which covers configuring multiple endpoints on the same link.
+* Carefully follow the [Handling Combined Endpoints](Add-an-endpoint#Handling-Combined-Endpoints) section in the Add Endpoint  process, which covers configuring multiple endpoints on the same link.
 
 **Outcome:**  
 Configuration \-  

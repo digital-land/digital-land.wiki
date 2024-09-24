@@ -1,11 +1,5 @@
-This section covers situations where we maintain the data for existing provisions, either by adding new endpoints or managing updates by the provider to existing ones. The scenarios are split into data being added and data being removed. In reality, endpoint updates could be a combination of both, in which case you will need to follow each process for entities which have been added or removed.
 
-It’s important to note that there are two different types of endpoints that we add, and the type of endpoint for a provision affects how we maintain it.
-
-* Revising endpoint \- where the data provider publishes updates to the data to the same endpoint. We ask Local Planning Authorities providing data for ODP to publish in this way. There should generally only be one live endpoint per provision.  
-* Static endpoint \- a download location for a dataset which will not change. Instead, the provider shares updates to the by publishing a new dataset at a new endpoint. Datasets released this way are generally National datasets which publish annual releases, like the green-belt dataset or like ONS statistical geography releases (e.g. LPA boundaries).
-
-Because of this difference, endpoints for National datasets which use static endpoints are kept live even when a new one is released, while endpoints for ODP datasets are generally retired if the provider shares a new endpoint.
+The scenarios are split into data being added and data being removed. In reality, endpoint updates could be a combination of both, in which case you will need to follow each process for entities which have been added or removed.
 
 ## New endpoint for existing provision
 
