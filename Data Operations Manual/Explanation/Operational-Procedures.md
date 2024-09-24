@@ -3,7 +3,11 @@ One of the key responsibilities of the data management team is adding new endpoi
 
 These procedures can vary based on whether a dataset is national or compiled, whether the data provider publishes updates to the same endpoint or a completely new one, and what sort of update has been made to an endpoint.
 
-To help with this complexity, the [adding](Adding-Data) and [maintaining](Maintaining-Data) sections of our tutorials explain a range of scenarios that can occur and detail what should be done for each. The procedures for each scenario link to the relevant [how-to guides](How-to-guides) that should be followed for each step.
+To help with this complexity, we've got a few levels of documentation to help: 
+
+1. This explanatory overview is at the highest level. 
+2. Below that, the tutorials section covers a range of different scenarios that can occur when [adding](Adding-Data) and [maintaining](Maintaining-Data) data and explain the procedure that should be followed in each one. 
+3. The procedure steps in the scenarios link to the most detailed level of documentation - the [how-to guides](How-to-guides) - which give step by step instructions for how to complete particular tasks.
 
 ## Validating data
 
