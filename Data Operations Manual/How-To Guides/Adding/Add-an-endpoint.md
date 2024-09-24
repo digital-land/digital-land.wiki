@@ -31,8 +31,8 @@
    The most common step here will be using `column.csv` to add in extra column mappings.
 
 
-   > [!TIP]  
-   > Check the [Endpoint-edge-cases](#Endpoint edge-cases) section below for guidance on how to handle configuration for some non-standard scenarios.
+   >[!TIP]  
+   >Check the [Endpoint-edge-cases](#Endpoint edge-cases) section below for guidance on how to handle configuration for some non-standard scenarios.
    
 
 1. **Run add_endpoint_and_lookups script**  
