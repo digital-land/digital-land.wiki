@@ -4,8 +4,7 @@
 
 ## Development
 
-- Explanation
-  - [[Developer Best Practices]]
+  - [[Key Priciples]]
   - [[Onboarding]]
   - [[Best Practices Deployment]]
   - [[Best Practices Testing]]
@@ -21,7 +20,7 @@
 
 - [Install python 3.8 on linux](How‐To-Guides-‐-Set-Up-python-3.8-On-Linux)
 
-## Architecture
+## Architecture & Infrastructure
 
 - [[Architecture Decision Records (ADRs)]]
 - [[Solution design index]]
