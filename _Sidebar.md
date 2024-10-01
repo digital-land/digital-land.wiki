@@ -21,6 +21,7 @@
   - Adding
     - [[Add a new dataset and collection]]
     - [[Add an endpoint]]
+    - [[Configure an endpoint]]
     - [[Endpoint URL Types And Plugins]]
   - Maintaining
     - [[Assign entities]]
