@@ -82,6 +82,8 @@ Important fields:
 * `field` \- the field to use the concatenated value in  
 * `fields` \- a list of the fields in the resource (or our schema?) to concatenate, separated by a semicolon  
 * `separator` \- an optional separator to use between the concatenated values
+* `prepend` \- optional text to add before the concatenated values
+* `append` \-  optional text to add after the concatenated values
 
 ## [pipeline/convert](https://github.com/digital-land/specification/blob/main/content/dataset/convert.md?plain=1) 
 
