@@ -19,15 +19,18 @@ The pipeline can collect data published in a wide range of different formats, wh
 These can typically be added as they are with no problems. The pipeline can read most common formats and will transform them into the csv format it needs if they’re not already supplied as csv.
 
 **Web servers**
-Web server endpoints usually provide some flexibility around the format that data is returned in. The data provider may have shared a correctly configured URL which returns valid data, or they may have just provided a link to the server root page which does not contain data we can process.
+Web server endpoints usually provide some flexibility around the format that data is returned in. The data provider may have shared a correctly configured URL which returns valid data, or they may have just provided a link to the server service directory, which does not itself contain data we can process.
 
 E.g. this URL from Canterbury provides information on a number of different planning-related layers available from their ArcGIS server:
 `https://mapping.canterbury.gov.uk/arcgis/rest/services/External/Planning_Constraints_New/MapServer`
 
-Depending on the endpoint, it may be necessary to either **edit the URL** to return valid data, or **use a plugin** to make sure the data is processed correctly. A plugin is typically needed for an API endpoint if the collector needs to paginate (e.g. ArcGIS API typically limits to 1,000 records per fetch) or strip unnecessary content from the response (e.g. WFS feeds can sometimes contain access timestamps which can result in a new resource being created each day the collector runs).
+Depending on the endpoint, it may be necessary to either **edit the URL** to return valid data, or **use a plugin** to make sure the data is processed correctly. A plugin is typically needed for an API endpoint if the collector needs to paginate (e.g. the ArcGIS API typically limits to 1,000 records per fetch) or strip unnecessary content from the response (e.g. WFS feeds can sometimes contain access timestamps which can result in a new resource being created each day the collector runs).
+
+>[!NOTE]  
+> Wherever possible, we prefer to collect from a URL which returns data in an open standard such as geojson or WFS, instead of the ArcGIS service directory page.
 
 ## Adding query parameters to ArcGIS server URLs
-This is often necessary when LPAs provide truncated URLs, which only point to a services directory of an ArcGIS web server, rather than the data itself. To get a URL we can process you may need to:
+This is often necessary when LPAs only provide a link to the service directory page, rather than the data itself. To get a URL we can process you may need to:
 
 1. **Identify the correct layer**. If there isn’t a layer name already clear in the URL you may need to check which feature layers there are on the server by getting to the services directory. This is usually a URL which ends with MapServer or FeatureServer
 
