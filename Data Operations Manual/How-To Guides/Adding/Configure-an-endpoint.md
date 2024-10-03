@@ -85,6 +85,8 @@ Important fields:
 * `prepend` \- optional text to add before the concatenated values
 * `append` \-  optional text to add after the concatenated values
 
+To generate a WKT point from X and Y columns, use a `separator` of `" "` (a single space), a `prepend` of `"POINT ("` and a `append` of `")"` - the columns will then be concatenated into `POINT(X Y)`.
+
 ## [pipeline/convert](https://github.com/digital-land/specification/blob/main/content/dataset/convert.md?plain=1) 
 
 *Unsure\!*
