@@ -1,1 +1,1 @@
-[Incremental Loading - Phase 1]([https://github.com/digital-land/digital-land/wiki/ADR-%E2%80%90-Incremental-Loading-%E2%80%90-Phase-1/])
+[Incremental Loading - Phase 1][https://github.com/digital-land/digital-land/wiki/ADR-%E2%80%90-Incremental-Loading-%E2%80%90-Phase-1/]
