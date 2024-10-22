@@ -36,4 +36,7 @@
   - [[Adding Data]]
   - [[Maintaining Data]]
   - [[Monitoring Data Quality]]
+- Other Documentation
+  - [[Architecture design records]]
+
 
